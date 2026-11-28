@@ -6,7 +6,8 @@ env:
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 1 * * *"  # 02:00 hora de Madrid en invierno (03:00 en verano): comprobar y publicar posts programados
+    - cron: "17 2 * * *"
+      timezone: "Europe/Madrid"
   push:
     branches:
       - main
