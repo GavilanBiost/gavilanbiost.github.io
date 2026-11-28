@@ -130,7 +130,11 @@ def audit():
             continue
         if page.lang != "es" or page.h1_count != 1:
             fail(f"lang={page.lang!r}; H1 count={page.h1_count}")
-        expected = page.url
+        expected = (
+            f"{BASE}/post/{path.name}"
+            if relative.startswith("_scheduled/")
+            else page.url
+        )
         if not relative.startswith("preview/") and page.canonicals != [expected]:
             fail(f"canonical must be {expected}")
         if not page.schemas:
