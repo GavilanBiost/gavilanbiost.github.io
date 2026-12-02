@@ -402,6 +402,25 @@
   ],
   "publicaciones": [
     {
+      "title": "Precision Nutrition at a Crossroads: From Biological Prediction to Contextual Implementation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42994801/",
+      "meta": "ADVANCES IN NUTRITION (BETHESDA, MD.) · 2026",
+      "description": "Jordi Salas-Salvadó, Jesús García-Gavilán, Jiaqi Ni, Adrián Hernández-Cacho, ...",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1016/j.advnut.2026.100764"
+        },
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42994801/"
+        }
+      ],
+      "originalTitle": "Precision Nutrition at a Crossroads: From Biological Prediction to Contextual Implementation.",
+      "year": "2026",
+      "tags": []
+    },
+    {
       "title": "Metabolomic profiling of ultra-processed food consumption and cardiovascular risk in Spanish preschool children: a cross-sectional study.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42777335/",
       "meta": "EBIOMEDICINE · 2026",
