@@ -11,6 +11,7 @@ from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlsplit
+from zoneinfo import ZoneInfo
 
 BASE = "https://gavilanbiost.com"
 ROOT = Path(__file__).resolve().parents[1]
@@ -119,7 +120,7 @@ def audit():
             pages[path] = Page(path)
         except (ValueError, json.JSONDecodeError) as exc:
             errors.append(f"{path.relative_to(ROOT)}: {exc}")
-    today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+    today = datetime.datetime.now(ZoneInfo("Europe/Madrid")).date().isoformat()
     for path, page in pages.items():
         relative = path.relative_to(ROOT).as_posix()
         def fail(message):

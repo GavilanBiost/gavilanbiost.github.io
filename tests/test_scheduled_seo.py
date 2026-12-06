@@ -6,11 +6,18 @@ from pathlib import Path
 from unittest.mock import patch
 
 import home_data
+import layout
 import update_blog
 import update_sitemap
 
 
 class ScheduledSEO(unittest.TestCase):
+    def test_publication_date_rolls_over_at_midnight_in_madrid(self):
+        instant = datetime.datetime(2026, 12, 6, 23, 15, tzinfo=datetime.UTC)
+        with patch.object(layout.datetime, "datetime", wraps=datetime.datetime) as clock:
+            clock.now.side_effect = instant.astimezone
+            self.assertEqual(layout.publication_date(), datetime.date(2026, 12, 7))
+
     def test_scheduled_post_enters_listings_and_sitemap_only_when_due(self):
         with tempfile.TemporaryDirectory() as temp:
             directory = Path(temp)

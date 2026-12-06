@@ -20,7 +20,7 @@ def sync_post_indexability(today=None):
 
     Only remove noindex that this function added; preserve editorial exclusions.
     """
-    today = today or datetime.datetime.now(datetime.UTC).date()
+    today = today or layout.publication_date()
     for path in sorted(POSTS_DIR.glob("*.html")):
         if path.name in EXCLUDED_FILES:
             continue
@@ -123,7 +123,7 @@ def parse_date(date_text):
 
 
 def publish_scheduled_posts():
-    today = datetime.datetime.now(datetime.UTC).date()
+    today = layout.publication_date()
     for path in sorted(SCHEDULED_POSTS_DIR.glob("*.html")):
         content = path.read_text(encoding="utf-8")
         post_dt = parse_date(extract_meta(content, "post-date"))
@@ -139,7 +139,7 @@ def publish_scheduled_posts():
 
 def load_posts(today=None):
     posts = []
-    today = today or datetime.datetime.now(datetime.UTC).date()
+    today = today or layout.publication_date()
 
     for path in sorted(POSTS_DIR.glob("*.html")):
         if path.name in EXCLUDED_FILES:

@@ -7,6 +7,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
+import layout
+
 BASE_URL = "https://gavilanbiost.com"
 SITEMAP_PATH = Path("sitemap.xml")
 TUTORIALES_DIR = Path("tutoriales")
@@ -115,7 +117,7 @@ def should_include_post(path: Path, today=None) -> bool:
     if post_dt is None:
         return True
 
-    today = today or datetime.datetime.now(datetime.UTC).date()
+    today = today or layout.publication_date()
     return post_dt.date() <= today
 
 

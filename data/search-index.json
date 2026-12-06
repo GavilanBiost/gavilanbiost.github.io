@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "title": "La dieta no es una variable",
+      "url": "/post/la-dieta-no-es-una-variable.html",
+      "meta": "BLOG · 07/12/2026",
+      "description": "Cómo influyen las recetas, las raciones, el procesado y la memoria al medir la dieta, y qué aportan las ontologías y los biomarcadores.",
+      "links": [
+        {
+          "label": "Leer post",
+          "url": "/post/la-dieta-no-es-una-variable.html"
+        }
+      ],
+      "originalTitle": "La dieta no es una variable",
+      "year": "2026",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
       "title": "El precio de la metabolómica",
       "url": "/post/el-precio-de-la-metabolomica.html",
       "meta": "BLOG · 30/11/2026",
@@ -29,23 +46,6 @@
         }
       ],
       "originalTitle": "Superinteligencia por decreto",
-      "year": "2026",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "title": "La dieta no es una variable",
-      "url": "/post/la-dieta-no-es-una-variable.html",
-      "meta": "BLOG · 18/11/2026",
-      "description": "Cómo influyen las recetas, las raciones, el procesado y la memoria al medir la dieta, y qué aportan las ontologías y los biomarcadores.",
-      "links": [
-        {
-          "label": "Leer post",
-          "url": "/post/la-dieta-no-es-una-variable.html"
-        }
-      ],
-      "originalTitle": "La dieta no es una variable",
       "year": "2026",
       "tags": [
         "blog"

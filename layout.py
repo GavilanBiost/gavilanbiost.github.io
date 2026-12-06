@@ -27,6 +27,10 @@ DEFAULT_IMAGE_ALT = "Jesús F. García Gavilán: bioinformática, bioestadístic
 SPAIN_TIMEZONE = ZoneInfo("Europe/Madrid")
 
 
+def publication_date():
+    return datetime.datetime.now(SPAIN_TIMEZONE).date()
+
+
 def last_updated_timestamp():
     return datetime.datetime.now(SPAIN_TIMEZONE).strftime("%d/%m/%Y %H:%M %Z")
 
