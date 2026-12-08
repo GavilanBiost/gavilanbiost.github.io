@@ -122,22 +122,22 @@
   ],
   "noticias": [
     {
-      "title": "261204_Jesús_cafeina",
-      "url": "https://sciencemediacentre.es/261204jesuscafeina",
-      "meta": "SMC España · 04/12/2026",
-      "description": "SMC España",
-      "links": [],
-      "originalTitle": "261204_Jesús_cafeina",
-      "year": "2026",
-      "tags": []
-    },
-    {
       "title": "Una sola bebida energética o con cafeína puede aumentar la tensión arterial en menores durante horas, según una revisión",
       "url": "https://sciencemediacentre.es/una-sola-bebida-energetica-o-con-cafeina-puede-aumentar-la-tension-arterial-en-menores-durante",
       "meta": "SMC España · 04/12/2026",
       "description": "SMC España",
       "links": [],
       "originalTitle": "Una sola bebida energética o con cafeína puede aumentar la tensión arterial en menores durante horas, según una revisión",
+      "year": "2026",
+      "tags": []
+    },
+    {
+      "title": "261204_Jesús_cafeina",
+      "url": "https://sciencemediacentre.es/261204jesuscafeina",
+      "meta": "SMC España · 04/12/2026",
+      "description": "SMC España",
+      "links": [],
+      "originalTitle": "261204_Jesús_cafeina",
       "year": "2026",
       "tags": []
     },
