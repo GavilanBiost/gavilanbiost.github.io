@@ -1770,22 +1770,22 @@
   ],
   "noticias": [
     {
-      "title": "261204_Jesús_cafeina",
-      "url": "https://sciencemediacentre.es/261204jesuscafeina",
-      "meta": "SMC España · 04/12/2026",
-      "description": "SMC España",
-      "links": [],
-      "originalTitle": "261204_Jesús_cafeina",
-      "year": "2026",
-      "tags": []
-    },
-    {
       "title": "Una sola bebida energética o con cafeína puede aumentar la tensión arterial en menores durante horas, según una revisión",
       "url": "https://sciencemediacentre.es/una-sola-bebida-energetica-o-con-cafeina-puede-aumentar-la-tension-arterial-en-menores-durante",
       "meta": "SMC España · 04/12/2026",
       "description": "SMC España",
       "links": [],
       "originalTitle": "Una sola bebida energética o con cafeína puede aumentar la tensión arterial en menores durante horas, según una revisión",
+      "year": "2026",
+      "tags": []
+    },
+    {
+      "title": "261204_Jesús_cafeina",
+      "url": "https://sciencemediacentre.es/261204jesuscafeina",
+      "meta": "SMC España · 04/12/2026",
+      "description": "SMC España",
+      "links": [],
+      "originalTitle": "261204_Jesús_cafeina",
       "year": "2026",
       "tags": []
     },
@@ -1816,16 +1816,6 @@
       "description": "Science Media Centre España",
       "links": [],
       "originalTitle": "Un estudio calcula que reemplazar los lácteos por alternativas de origen vegetal reduce la ingesta de yodo - Science Media Centre España",
-      "year": "2026",
-      "tags": []
-    },
-    {
-      "title": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio - La Nueva España",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcTdBLXBXMTJwMFpJbGdhMzZWZUQ3dkdJUTcwaGxPcUJBMVRhTEFpWDVqM0xLdjV2dlh5WUhjc09RNE5EUFduX0JlTkVacm9RbjlITTdnNF9kUXpTZ2NqRWhwSTMwU19lN25UempQTkZrdVlaVFBBX3dDUVprU2FlNlNKUXR5S3hoczkzU0g0elBfR2lCazQ4VGpBR0RPQnp5WC1kUUtTLUsyU2VGLUJkY3lJQ09xMy1sbjhz0gHAAUFVX3lxTFAtQmtad0w0YWVTZTNqcmNUekFhcWxqRjVPV0JudjV4UVdycHlGbnJUenI2U09ULXhRNzF3ZXNWTy05Mmx0cV9MbVpIclp1cGVWXzJqQ2tXN1o3a3VFMDZqZlUxYk1ERFNPVlZ1UWkwT25TQ2l0MHM5VFBkUExvbUJwU3J3UmxJR1h4VHYzck96b3ViaUZ1cFlaanZuVE5tRHZTQ05GOXNBRFdkMVo2YWVjM0ttbXFsNVhGZ0NKbFlEeQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "meta": "La Nueva España · 05/11/2026",
-      "description": "La Nueva España",
-      "links": [],
-      "originalTitle": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio - La Nueva España",
       "year": "2026",
       "tags": []
     },
@@ -2021,7 +2011,7 @@
     },
     {
       "title": "La microbiota intestinal puede actuar como mediador entre la dieta y la depresión - Expansión",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYTNXYlRJOGdTMkUtc3pwZ240eTk5N3p6UVFIVW53MmpPM08tclNYOF9XdGFtSlJVY3ZvenlnaVV6cEdZZjRoVjktNUp2N1N0UnVId216X3RLcW1iSW1jMWFrc2FaVlhvN0w1NDlzSnZQZFp3YmE2ZVUxNHBCQ0hlZlp6eWdtY215QmZ3cdIBjAFBVV95cUxQdm1yUlRjX2F5RW5CcGhJTGNlNmRWY1RodkN0QXdmX19GSmpnaVd4NXhNbHdvSTJkT0ZoaGNQOWp1MnpUZ0p6NE1mbUdBX2Nuek0yNEs4aW1pRDkzTUVCTE5EMFVLQURncWQteGxNaVdmZHdrMFJSeXlVcnBaYVVkYlptaUJvbHhncTFVOA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYTNXYlRJOGdTMkUtc3pwZ240eTk5N3p6UVFIVW53MmpPM08tclNYOF9XdGFtSlJVY3ZvenlnaVV6cEdZZjRoVjktNUp2N1N0UnVId216X3RLcW1iSW1jMWFrc2FaVlhvN0w1NDlzSnZQZFp3YmE2ZVUxNHBCQ0hlZlp6eWdtY215QmZ3cdIBjAFBVV95cUxQdm1yUlRjX2F5RW5CcGhJTGNlNmRWY1RodkN0QXdmX19GSmpnaVd4NXhNbHdvSTJkT0ZoaGNQOWp1MnpUZ0p6NE1mbUdBX2Nuek0yNEs4aW1pRDkzTUVCTE5EMFVLQURncWQteGxNaVdmZHdrMFJSeXlVcnBaYVVkYlptaUJvbHhncTFVOA?oc=5",
       "meta": "Expansión · 23/03/2026",
       "description": "Expansión",
       "links": [],
@@ -2120,6 +2110,16 @@
       "tags": []
     },
     {
+      "title": "Dos nuevas colaboraciones CIBERDEM y CIBEROBN estudiarán biomarcadores de riesgo metabólico y el papel de apoCIII en la medicina de precisión | CIBERISCIII - Centro de Investigación Biomédica en Red (CIBER)",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNN0k1ZVExQ3Zfal9vdk9XeEZGVnVPRE05aE1NbHIyVUxNZ2JGM1hOZV8yZ2c4dDIwRzN2SHFQWUJpRGZ4SU5DYlJaTWlTWUYzYm8wTHV0ZmFXZDhFMzdQaFNkcm8zTjVleHFrOGpGWlUycFFMeF9PYUl5ZDV3dW9ZWXE1QXRDX3lDTDFjd0xNSDY5eUUtaGxhV2d5MVh6WkdZSGN2RFlpSVBNMmxkY1REV3F6c0lmVXg0dl92eFVuaFVrVlVNRzlmWHdUNXVjaFAxSEJxRlRuVFBDYXdFd3djT1FTbHI3OHAtalEyMElnUDJXMEMzX2ZoQnB0akRzQVdSQkw3ZEtkNXA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "meta": "Centro de Investigación Biomédica en Red (CIBER) · 13/01/2026",
+      "description": "Centro de Investigación Biomédica en Red (CIBER)",
+      "links": [],
+      "originalTitle": "Dos nuevas colaboraciones CIBERDEM y CIBEROBN estudiarán biomarcadores de riesgo metabólico y el papel de apoCIII en la medicina de precisión | CIBERISCIII - Centro de Investigación Biomédica en Red (CIBER)",
+      "year": "2026",
+      "tags": []
+    },
+    {
       "title": "La obesidad sarcopénica acelera el deterioro cognitivo en personas mayores",
       "url": "https://www.news3edad.com/2025/12/16/la-obesidad-sarcopenica-acelera-el-deterioro-cognitivo-en-personas-mayores/?utm_source=rss&utm_medium=rss&utm_campaign=la-obesidad-sarcopenica-acelera-el-deterioro-cognitivo-en-personas-mayores",
       "meta": "NewsTerceraEdad · 16/12/2025",
@@ -2181,7 +2181,7 @@
     },
     {
       "title": "Cuál es la dieta recomendada por expertos para perder peso sin debilitar los huesos - Infobae",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNnNadDE2eURybEdHVGZWWTZxcEFUVzc5VEk2bi15eXhDbk5hU1laOGp3eWluRmVNamJoemhVbG5aNE1qNmtyMkZjaVFmc2dDWVloODhGSTRSUVE5c3d4NlJVVl9QaVFfa2g3bGZiLUtxRkhSTWlmd2xzWXZKT0syRXJGS3V0RFVYV000ZE5mZGRybVRpYVhsX0FfY3RyR2NHTnpBOVpYU1hmQ1ROTVdjYkdfT1RXamJvQ25UWlM4Nm14N03SAd4BQVVfeXFMTzd2WS1mcGxQVG5sQk5heEhoSjhwd04xbzRhcFJLdUtCaFloODZVRi1xaWVTM0diQW5CLWVxdlVaWmZOOUw0RVBfNUZ4SmhqM29FTmc2MVZiSHAyZFhkYWRzLXgtSWppVFhzQy1uOUdUQmJ6VzJMODN1UTVxdTJVdC14eW51WS01akZkMkoySC1OZ1hmWG15d2hwc2Q3QlB4Qkx6QzlLX3cwdkZnYU42NTd2cVF5ZXBiRlA1ZWtENDQzT0ZGeUt5d0pSRHU2RlVHQVlGUFU4bC1uM2RTdVln?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNnNadDE2eURybEdHVGZWWTZxcEFUVzc5VEk2bi15eXhDbk5hU1laOGp3eWluRmVNamJoemhVbG5aNE1qNmtyMkZjaVFmc2dDWVloODhGSTRSUVE5c3d4NlJVVl9QaVFfa2g3bGZiLUtxRkhSTWlmd2xzWXZKT0syRXJGS3V0RFVYV000ZE5mZGRybVRpYVhsX0FfY3RyR2NHTnpBOVpYU1hmQ1ROTVdjYkdfT1RXamJvQ25UWlM4Nm14N03SAd4BQVVfeXFMTzd2WS1mcGxQVG5sQk5heEhoSjhwd04xbzRhcFJLdUtCaFloODZVRi1xaWVTM0diQW5CLWVxdlVaWmZOOUw0RVBfNUZ4SmhqM29FTmc2MVZiSHAyZFhkYWRzLXgtSWppVFhzQy1uOUdUQmJ6VzJMODN1UTVxdTJVdC14eW51WS01akZkMkoySC1OZ1hmWG15d2hwc2Q3QlB4Qkx6QzlLX3cwdkZnYU42NTd2cVF5ZXBiRlA1ZWtENDQzT0ZGeUt5d0pSRHU2RlVHQVlGUFU4bC1uM2RTdVln?oc=5&hl=en-US&gl=US&ceid=US:en",
       "meta": "Infobae · 30/09/2025",
       "description": "Infobae",
       "links": [],
@@ -2281,7 +2281,7 @@
     },
     {
       "title": "Reducir el azúcar en infancia podría prevenir enfermedades crónicas - Vida y Salud",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RZU5BbmU0dUxZM1pSZWEtcF96eTM3VkNISC1VeXU4Z0xOeHhYTEFVUWk4VWZyUUY3Mzh2amZXMndCci1lNlVpMXdXa1c4UHFZQ0FJODU4Vk9vYnFUNjZNVmNqWkEyQ2M?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RZU5BbmU0dUxZM1pSZWEtcF96eTM3VkNISC1VeXU4Z0xOeHhYTEFVUWk4VWZyUUY3Mzh2amZXMndCci1lNlVpMXdXa1c4UHFZQ0FJODU4Vk9vYnFUNjZNVmNqWkEyQ2M?oc=5",
       "meta": "Vida y Salud · 25/11/2024",
       "description": "Vida y Salud",
       "links": [],
@@ -2391,11 +2391,21 @@
     },
     {
       "title": "Sustituir parte de la carne roja por pescado azul como sardinas evitaría hasta 750.000 muertes al año - Newtral",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02cXZFNlFsNHBXeDctNVJYNTQ5Rk9sUlVwTTU1TFR4dXRFYUVoYzlXYXFEZGtuY1pHZ1pQc2QxckpUMjJuekJKdmVtUDRFcFllLWpqazIxMklGaUVhNHhQZDBLLVdVYTlHNFR1V2FQZ0xjT1k4U2JQWEJNM1c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02cXZFNlFsNHBXeDctNVJYNTQ5Rk9sUlVwTTU1TFR4dXRFYUVoYzlXYXFEZGtuY1pHZ1pQc2QxckpUMjJuekJKdmVtUDRFcFllLWpqazIxMklGaUVhNHhQZDBLLVdVYTlHNFR1V2FQZ0xjT1k4U2JQWEJNM1c?oc=5&hl=en-US&gl=US&ceid=US:en",
       "meta": "Newtral · 10/04/2024",
       "description": "Newtral",
       "links": [],
       "originalTitle": "Sustituir parte de la carne roja por pescado azul como sardinas evitaría hasta 750.000 muertes al año - Newtral",
+      "year": "2024",
+      "tags": []
+    },
+    {
+      "title": "Adiós a la carne: los tres pescados baratos que salvarían miles de vidas en España según los médicos - El Español",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWFkMEhYN3NyeV9SWlBaV3IweWlYQzJqQjdBSXlSdXdldTkydWVDSTNtbHVZajl0MU8td012clBZZU1tSUI0OGhnQ1pBWDF4NXMtNzVJYkJfR1N6TjAwN3NHMUVsR0QxaE5uSGNwMm9aeFVuTDRQVkZQdDJudzRpcEZTMkxqMDJNeUR2bTZYWlFYM3ktSW5lYlhBczdabF9hMHc4dmR5cnhVZTRwbVlEeG1FdlY0eHdtMUNNVHd6c0pMaEJvQURQa3ctWk4zRldn0gHWAUFVX3lxTE1RNG56NTg2RzdFY0VDanlkWEdnM0lSRVFYMUNYVWZzbElJLU45Qy05Y3dEd2U1QXJmUFhQNWJ6YjdKeXYwTExka21ITmo3YjFMWG5wUEdwVllGZ0hGMjRPUFBZYUE1Q2t4Z1VraFhHUDMyX29seHhqQTVnQ0NFdTFSTHJiNVV5dnM1NFdtcHo5VV9vOEFLdFcxV3ExMnBhZmN0aGZPejNwMEE5YzJ6Y2RBWnRxZVRtTmFrZDRkYXZIN0dBTTl2ZFlUODdpVUZ6b2dqRkVTdEE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "meta": "El Español · 10/04/2024",
+      "description": "El Español",
+      "links": [],
+      "originalTitle": "Adiós a la carne: los tres pescados baratos que salvarían miles de vidas en España según los médicos - El Español",
       "year": "2024",
       "tags": []
     },
@@ -2560,6 +2570,16 @@
       "tags": []
     },
     {
+      "title": "Seguir una dieta mediterránea hipocalórica y hacer ejercicio retrasa la pérdida de masa muscular asociada a la edad - Centro de Investigación Biomédica en Red (CIBER)",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNUhHRUpKcW5MQXdONmZRNDZIdko3LURtS0szWTIzQlU1R3JtUXdjYTNqaFFVZjM1VEpzY2twb09GeEpTTXliRmZHTjRXdDN6dUJnMUF0ejlQdjdqbzZoS2dsbWtRNUVDUGpUVENTYVBWLU9OSkFyN0hNamtQUnVqNmd5M1BQRjROd1ZaMjkwRlZMcTBIQ21LUXFWeUxxLTdWclhGcWptMWM3RUR6Y1c1MDJmUEVSdkJvU0ZGS1VHVTlTX3haRk0tZ01YV25aaE1uNGdlZWMtYW03MU1SWTV6X0RaZzZsUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "meta": "Centro de Investigación Biomédica en Red (CIBER) · 20/10/2023",
+      "description": "Centro de Investigación Biomédica en Red (CIBER)",
+      "links": [],
+      "originalTitle": "Seguir una dieta mediterránea hipocalórica y hacer ejercicio retrasa la pérdida de masa muscular asociada a la edad - Centro de Investigación Biomédica en Red (CIBER)",
+      "year": "2023",
+      "tags": []
+    },
+    {
       "title": "Seguir una dieta mediterránea hipocalórica y practicar ejercicio retrasa la pérdida de masa muscular asociada a la edad",
       "url": "https://www.news3edad.com/2023/10/19/seguir-una-dieta-mediterranea-hipocalorica-y-practicar-ejercicio-retrasa-la-perdida-de-masa-muscular-asociada-a-la-edad/?utm_source=rss&utm_medium=rss&utm_campaign=seguir-una-dieta-mediterranea-hipocalorica-y-practicar-ejercicio-retrasa-la-perdida-de-masa-muscular-asociada-a-la-edad",
       "meta": "NewsTerceraEdad · 19/10/2023",
@@ -2586,6 +2606,16 @@
       "description": "Diari Digital URV",
       "links": [],
       "originalTitle": "Seguir una dieta mediterrània hipocalòrica i practicar exercici retarda la pèrdua de massa muscular associada a l’edat",
+      "year": "2023",
+      "tags": []
+    },
+    {
+      "title": "La dieta mediterránea mejora la salud de nuestro hígado y se relaciona con los cambios en la microbiota - Centro de Investigación Biomédica en Red (CIBER)",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcUxMSjdEVVkzNzN1cXctQXdTWU1ra2dseWNMb2hOTUNVdXV0dHFJSXFFM0IxM1FIRlhiVmtMUkNnbU5UQ3Q1UGhHUjR2ckpoaEhYSHhaYmZFeXhSbEFvaVlLZmF2ejlkR1QxWklkNXREMnhrelJoQVN3ZmFFWTZxSzNEVG9GaDlfMkhJUVNraXhILWxNRFc4YmZObTlMcHdYTDYxS01vSzJYMVdPWVJsWi1BcFU2REdQM1M5UWZ5UHlCSTdILVFEVEZya2h2Nko3aUJaN29n?oc=5",
+      "meta": "Centro de Investigación Biomédica en Red (CIBER) · 18/09/2023",
+      "description": "Centro de Investigación Biomédica en Red (CIBER)",
+      "links": [],
+      "originalTitle": "La dieta mediterránea mejora la salud de nuestro hígado y se relaciona con los cambios en la microbiota - Centro de Investigación Biomédica en Red (CIBER)",
       "year": "2023",
       "tags": []
     },
