@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://gavilanbiost.com/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -271,6 +271,30 @@
     </image:image>
     <image:image>
       <image:loc>https://gavilanbiost.com/img/posts/la-dieta-no-es-una-variable/cuestionario-biomarcador-alimentacion-controlada.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gavilanbiost.com/post/maldicion-dimensionalidad-epidemiologia.html</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gavilanbiost.com/img/posts/maldicion-dimensionalidad-epidemiologia/maldicion-dimensionalidad-og.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gavilanbiost.com/img/posts/maldicion-dimensionalidad-epidemiologia/distancias-vecinos-alta-dimension.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gavilanbiost.com/img/posts/maldicion-dimensionalidad-epidemiologia/embudo-exposoma-nhanes.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gavilanbiost.com/img/posts/maldicion-dimensionalidad-epidemiologia/distancia-origen-2-10-100-dimensiones.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gavilanbiost.com/img/posts/maldicion-dimensionalidad-epidemiologia/vibracion-efecto-mortalidad.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gavilanbiost.com/img/posts/maldicion-dimensionalidad-epidemiologia/recetario-riesgo-cancer.webp</image:loc>
     </image:image>
   </url>
   <url>

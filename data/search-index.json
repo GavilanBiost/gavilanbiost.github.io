@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "title": "La maldición de la dimensionalidad",
+      "url": "/post/maldicion-dimensionalidad-epidemiologia.html",
+      "meta": "BLOG · 13/12/2026",
+      "description": "Qué ocurre con las distancias al añadir variables y por qué las pruebas múltiples y la replicación importan al estudiar el exposoma.",
+      "links": [
+        {
+          "label": "Leer post",
+          "url": "/post/maldicion-dimensionalidad-epidemiologia.html"
+        }
+      ],
+      "originalTitle": "La maldición de la dimensionalidad",
+      "year": "2026",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
       "title": "La dieta no es una variable",
       "url": "/post/la-dieta-no-es-una-variable.html",
       "meta": "BLOG · 07/12/2026",
