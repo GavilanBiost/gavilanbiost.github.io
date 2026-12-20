@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "title": "Diez relojes en un tubo de sangre",
+      "url": "/post/relojes-proteomicos-edad-biologica.html",
+      "meta": "BLOG · 20/12/2026",
+      "description": "¿Qué miden los relojes proteómicos? Un ejemplo con la edad cerebral explica cómo cambia la brecha de edad al elegir con quién te comparas.",
+      "links": [
+        {
+          "label": "Leer post",
+          "url": "/post/relojes-proteomicos-edad-biologica.html"
+        }
+      ],
+      "originalTitle": "Diez relojes en un tubo de sangre",
+      "year": "2026",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
       "title": "La maldición de la dimensionalidad",
       "url": "/post/maldicion-dimensionalidad-epidemiologia.html",
       "meta": "BLOG · 13/12/2026",

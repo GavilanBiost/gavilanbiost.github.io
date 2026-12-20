@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "title": "Diez relojes en un tubo de sangre",
+      "url": "/post/relojes-proteomicos-edad-biologica.html",
+      "meta": "BLOG · 20/12/2026",
+      "description": "¿Qué miden los relojes proteómicos? Un ejemplo con la edad cerebral explica cómo cambia la brecha de edad al elegir con quién te comparas.",
+      "links": [
+        {
+          "label": "Leer post",
+          "url": "/post/relojes-proteomicos-edad-biologica.html"
+        }
+      ],
+      "originalTitle": "Diez relojes en un tubo de sangre",
+      "year": "2026",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
       "title": "La maldición de la dimensionalidad",
       "url": "/post/maldicion-dimensionalidad-epidemiologia.html",
       "meta": "BLOG · 13/12/2026",
@@ -29,23 +46,6 @@
         }
       ],
       "originalTitle": "La dieta no es una variable",
-      "year": "2026",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "title": "El precio de la metabolómica",
-      "url": "/post/el-precio-de-la-metabolomica.html",
-      "meta": "BLOG · 30/11/2026",
-      "description": "Cuánto cuesta la metabolómica y qué valor aporta a un estudio. Cómo comparar el precio por muestra, la cobertura molecular y la utilidad de los datos.",
-      "links": [
-        {
-          "label": "Leer post",
-          "url": "/post/el-precio-de-la-metabolomica.html"
-        }
-      ],
-      "originalTitle": "El precio de la metabolómica",
       "year": "2026",
       "tags": [
         "blog"
