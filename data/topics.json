@@ -8,7 +8,7 @@
   },
   {
     "label": "nutrición",
-    "count": 98,
+    "count": 87,
     "papers": 42,
     "posts": 12,
     "weight": 1.0
@@ -43,7 +43,7 @@
   },
   {
     "label": "biomarcadores",
-    "count": 23,
+    "count": 21,
     "papers": 3,
     "posts": 11,
     "weight": 0.80144
@@ -57,14 +57,14 @@
   },
   {
     "label": "dieta mediterránea",
-    "count": 33,
+    "count": 30,
     "papers": 16,
     "posts": 3,
     "weight": 0.61568
   },
   {
     "label": "microbiota",
-    "count": 28,
+    "count": 25,
     "papers": 9,
     "posts": 6,
     "weight": 0.67928
@@ -78,14 +78,14 @@
   },
   {
     "label": "obesidad",
-    "count": 21,
+    "count": 20,
     "papers": 14,
     "posts": 1,
     "weight": 0.46448
   },
   {
     "label": "composición corporal",
-    "count": 20,
+    "count": 18,
     "papers": 12,
     "posts": 1,
     "weight": 0.42704
@@ -120,7 +120,7 @@
   },
   {
     "label": "cardiovascular",
-    "count": 25,
+    "count": 24,
     "papers": 16,
     "posts": 4,
     "weight": 0.66165
@@ -134,7 +134,7 @@
   },
   {
     "label": "diabetes",
-    "count": 32,
+    "count": 30,
     "papers": 11,
     "posts": 6,
     "weight": 0.69709
@@ -148,7 +148,7 @@
   },
   {
     "label": "cognición",
-    "count": 19,
+    "count": 16,
     "papers": 6,
     "posts": 2,
     "weight": 0.39446
@@ -169,7 +169,7 @@
   },
   {
     "label": "actividad física",
-    "count": 22,
+    "count": 20,
     "papers": 8,
     "posts": 4,
     "weight": 0.57342
