@@ -13,23 +13,31 @@ VOCABULARIO = {
     "machine learning": r"machine learning|aprendizaje automatico",
     "nutrición": r"nutric\w*|nutrition\w*|diet\w*|intake|foods?|alimenta(?:cion|rio|ria)s?|alimentos?",
     "PREDIMED": r"predimed",
+    "ensayos clínicos": r"trials?|ensayos? (?:clinicos?|aleatorizados?)",
     "R": r"r",
     "metabolómica": r"metabolom\w*",
+    "biomarcadores": r"biomarcador\w*|biomarkers?|huellas? bioquimicas?|petjada bioquimica|(?:metabolomic|metabolite) signatures?|firmas? (?:metabolomicas?|metabolicas?)",
     "Python": r"python",
     "dieta mediterránea": r"dieta mediterranea|mediterranean (?:style )?diet\w*|meddiet",
     "microbiota": r"microbiot\w*|microbiom\w*",
+    "cohortes": r"cohort\w*",
     "obesidad": r"obes\w*|overweight|sobrepeso",
+    "composición corporal": r"body composition|composicion corporal|adipos\w*|(?:body|visceral) fat|grasa (?:corporal|visceral)|lean mass|fat free mass|masa (?:grasa|magra|muscular)|sarcopen\w*",
     "mujeres": r"mujer(?:es)?|women|females?",
     "supervivencia": r"supervivencia|survival|cox|hazards?",
+    "predicción": r"predicci\w*|predict\w+|predecir|predice\w*|predij\w*",
     "metabolitos": r"metabolit\w*",
     "cardiovascular": r"cardiovascular\w*|cardiometabol\w*|heart|corazon",
     "ómicas": r"(?:multi ?)?(?:omic|proteom|genom|transcriptom|metabolom|lipidom|epigenom)\w*",
     "diabetes": r"diabet\w*",
     "envejecimiento": r"older adults|age?ing|envejec\w*",
+    "cognición": r"cogni\w*|demencia|dementia|alzheimer",
     "visualización": r"visuali[sz]\w*",
     "síndrome metabólico": r"metabolic syndrome|sindrome metabolico",
     "actividad física": r"physical activity|actividad fisica|exercise|ejercicio|sedentar\w*",
+    "nutrición de precisión": r"(?:precision|personali[sz]ed) nutrition|nutricion (?:personalizada|de precision)",
     "dimensionalidad": r"dimensional\w*|t sne|pca",
+    "validación": r"validacion\w*|validations?|validar|validad[oa]s?|validat(?:ed|ing|e|es)",
     "deep learning": r"deep learning|aprendizaje profundo",
     "inflamación": r"inflamm\w*|inflama\w*",
     "mortalidad": r"mortality|mortalidad",
@@ -102,6 +110,7 @@ def index_topics(index):
 
     rules = {name: re.compile(rf"\b(?:{pattern})\b") for name, pattern in patterns.items()}
     counts = Counter()
+    papers, posts = Counter(), Counter()
     for section, cards in index.items():
         for card in cards:
             text = document(card, section)
@@ -111,12 +120,28 @@ def index_topics(index):
                        if rx.search(title if name in ("R", "IA") else text)]
             card["topics"] = matches
             counts.update(matches)
+            if section == "publicaciones":
+                papers.update(matches)
+            elif section == "posts":
+                posts.update(matches)
 
-    maximum = max(counts.values(), default=0)
+    # La nube mide la presencia relativa en cada colección, con idéntico
+    # peso para ambas. El contador y la búsqueda incluyen todas las fichas.
+    n_papers = len(index.get("publicaciones", []))
+    n_posts = len(index.get("posts", []))
+    scores = {
+        name: 0.5 * (papers[name] / n_papers if n_papers else 0)
+            + 0.5 * (posts[name] / n_posts if n_posts else 0)
+        for name in patterns if papers[name] or posts[name]
+    }
+    if not scores:
+        return []
+    low, high = min(scores.values()), max(scores.values())
+    span = math.log(high / low)
     return [
-        {"label": name, "count": n,
-         "weight": round(math.log(n) / math.log(maximum), 5) if maximum > 1 else 0}
-        for name in patterns if (n := counts[name])
+        {"label": name, "count": counts[name], "papers": papers[name], "posts": posts[name],
+         "weight": round(math.log(score / low) / span, 5) if span else 0.5}
+        for name, score in scores.items()
     ]
 
 
@@ -126,8 +151,12 @@ def render_cloud(cloud):
         label = html.escape(item["label"])
         n = item["count"]
         hint = f"{n} resultado" if n == 1 else f"{n} resultados"
+        papers, posts = item["papers"], item["posts"]
+        sources = (f'{papers} {"paper" if papers == 1 else "papers"} · '
+                   f'{posts} {"post" if posts == 1 else "posts"}')
         buttons.append(
             f'<button type="button" class="topic" style="--weight:{item["weight"]}" '
-            f'data-count="{n}" data-hint="{hint}" aria-label="Buscar {label}, {hint}">{label}</button>'
+            f'data-count="{n}" data-hint="{hint} en total&#10;{sources}" '
+            f'aria-label="Buscar {label}, {hint} en total, {sources}">{label}</button>'
         )
     return "\n".join(buttons)

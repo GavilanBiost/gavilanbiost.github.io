@@ -2,131 +2,239 @@
   {
     "label": "machine learning",
     "count": 10,
-    "weight": 0.5022
+    "papers": 1,
+    "posts": 8,
+    "weight": 0.68719
   },
   {
     "label": "nutrición",
     "count": 98,
+    "papers": 42,
+    "posts": 12,
     "weight": 1.0
   },
   {
     "label": "PREDIMED",
     "count": 23,
-    "weight": 0.68386
+    "papers": 22,
+    "posts": 1,
+    "weight": 0.58201
+  },
+  {
+    "label": "ensayos clínicos",
+    "count": 27,
+    "papers": 22,
+    "posts": 5,
+    "weight": 0.74952
   },
   {
     "label": "R",
     "count": 14,
-    "weight": 0.57559
+    "papers": 0,
+    "posts": 4,
+    "weight": 0.45209
   },
   {
     "label": "metabolómica",
     "count": 18,
-    "weight": 0.6304
+    "papers": 5,
+    "posts": 12,
+    "weight": 0.83963
+  },
+  {
+    "label": "biomarcadores",
+    "count": 23,
+    "papers": 3,
+    "posts": 11,
+    "weight": 0.80144
   },
   {
     "label": "Python",
     "count": 3,
-    "weight": 0.23961
+    "papers": 0,
+    "posts": 2,
+    "weight": 0.22604
   },
   {
     "label": "dieta mediterránea",
     "count": 33,
-    "weight": 0.7626
+    "papers": 16,
+    "posts": 3,
+    "weight": 0.61568
   },
   {
     "label": "microbiota",
     "count": 28,
-    "weight": 0.72677
+    "papers": 9,
+    "posts": 6,
+    "weight": 0.67928
+  },
+  {
+    "label": "cohortes",
+    "count": 18,
+    "papers": 6,
+    "posts": 11,
+    "weight": 0.81979
   },
   {
     "label": "obesidad",
     "count": 21,
-    "weight": 0.66402
+    "papers": 14,
+    "posts": 1,
+    "weight": 0.46448
+  },
+  {
+    "label": "composición corporal",
+    "count": 20,
+    "papers": 12,
+    "posts": 1,
+    "weight": 0.42704
   },
   {
     "label": "mujeres",
     "count": 8,
-    "weight": 0.45353
+    "papers": 1,
+    "posts": 1,
+    "weight": 0.06628
   },
   {
     "label": "supervivencia",
     "count": 3,
-    "weight": 0.23961
+    "papers": 0,
+    "posts": 1,
+    "weight": 0.0
+  },
+  {
+    "label": "predicción",
+    "count": 19,
+    "papers": 4,
+    "posts": 10,
+    "weight": 0.77905
   },
   {
     "label": "metabolitos",
     "count": 25,
-    "weight": 0.70205
+    "papers": 14,
+    "posts": 11,
+    "weight": 0.86422
   },
   {
     "label": "cardiovascular",
     "count": 25,
-    "weight": 0.70205
+    "papers": 16,
+    "posts": 4,
+    "weight": 0.66165
   },
   {
     "label": "ómicas",
     "count": 23,
-    "weight": 0.68386
+    "papers": 6,
+    "posts": 16,
+    "weight": 0.93064
   },
   {
     "label": "diabetes",
     "count": 32,
-    "weight": 0.75589
+    "papers": 11,
+    "posts": 6,
+    "weight": 0.69709
   },
   {
     "label": "envejecimiento",
     "count": 12,
-    "weight": 0.54197
+    "papers": 9,
+    "posts": 1,
+    "weight": 0.36132
+  },
+  {
+    "label": "cognición",
+    "count": 19,
+    "papers": 6,
+    "posts": 2,
+    "weight": 0.39446
   },
   {
     "label": "visualización",
     "count": 9,
-    "weight": 0.47922
+    "papers": 0,
+    "posts": 3,
+    "weight": 0.35827
   },
   {
     "label": "síndrome metabólico",
     "count": 13,
-    "weight": 0.55943
+    "papers": 11,
+    "posts": 2,
+    "weight": 0.48897
   },
   {
     "label": "actividad física",
     "count": 22,
-    "weight": 0.67417
+    "papers": 8,
+    "posts": 4,
+    "weight": 0.57342
+  },
+  {
+    "label": "nutrición de precisión",
+    "count": 5,
+    "papers": 1,
+    "posts": 4,
+    "weight": 0.46996
   },
   {
     "label": "dimensionalidad",
     "count": 5,
-    "weight": 0.35102
+    "papers": 0,
+    "posts": 4,
+    "weight": 0.45209
+  },
+  {
+    "label": "validación",
+    "count": 10,
+    "papers": 1,
+    "posts": 9,
+    "weight": 0.72461
   },
   {
     "label": "deep learning",
     "count": 4,
-    "weight": 0.30236
+    "papers": 0,
+    "posts": 4,
+    "weight": 0.45209
   },
   {
     "label": "inflamación",
     "count": 5,
-    "weight": 0.35102
+    "papers": 3,
+    "posts": 2,
+    "weight": 0.32101
   },
   {
     "label": "mortalidad",
     "count": 14,
-    "weight": 0.57559
+    "papers": 3,
+    "posts": 4,
+    "weight": 0.50302
   },
   {
     "label": "regresión",
     "count": 10,
-    "weight": 0.5022
+    "papers": 0,
+    "posts": 6,
+    "weight": 0.58432
   },
   {
     "label": "IA",
     "count": 7,
-    "weight": 0.42441
+    "papers": 0,
+    "posts": 7,
+    "weight": 0.63459
   },
   {
     "label": "publicaciones",
     "count": 5,
-    "weight": 0.35102
+    "papers": 0,
+    "posts": 3,
+    "weight": 0.35827
   }
 ]

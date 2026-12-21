@@ -20,11 +20,14 @@
         "nutrición",
         "PREDIMED",
         "dieta mediterránea",
+        "cohortes",
         "obesidad",
         "supervivencia",
+        "predicción",
         "cardiovascular",
         "ómicas",
         "envejecimiento",
+        "cognición",
         "síndrome metabólico",
         "actividad física",
         "mortalidad",
@@ -77,6 +80,9 @@
         "nutrición",
         "R",
         "metabolómica",
+        "biomarcadores",
+        "cohortes",
+        "predicción",
         "metabolitos",
         "cardiovascular",
         "ómicas"
@@ -101,9 +107,13 @@
       "topics": [
         "nutrición",
         "metabolómica",
+        "biomarcadores",
+        "cohortes",
+        "predicción",
         "metabolitos",
         "ómicas",
         "actividad física",
+        "validación",
         "publicaciones"
       ]
     },
@@ -127,8 +137,12 @@
         "machine learning",
         "nutrición",
         "metabolómica",
+        "cohortes",
+        "predicción",
         "ómicas",
         "diabetes",
+        "cognición",
+        "validación",
         "deep learning",
         "mortalidad",
         "regresión",
@@ -153,10 +167,13 @@
       ],
       "topics": [
         "metabolómica",
+        "biomarcadores",
         "microbiota",
+        "cohortes",
         "metabolitos",
         "ómicas",
         "diabetes",
+        "validación",
         "inflamación"
       ]
     },
@@ -177,9 +194,13 @@
         "blog"
       ],
       "topics": [
+        "ensayos clínicos",
+        "biomarcadores",
+        "cohortes",
         "metabolitos",
         "ómicas",
         "dimensionalidad",
+        "validación",
         "deep learning",
         "regresión",
         "IA"
@@ -204,8 +225,10 @@
       "topics": [
         "machine learning",
         "nutrición",
+        "ensayos clínicos",
         "R",
         "metabolómica",
+        "biomarcadores",
         "ómicas",
         "IA"
       ]
@@ -229,13 +252,16 @@
       "topics": [
         "machine learning",
         "R",
+        "biomarcadores",
         "Python",
+        "predicción",
         "metabolitos",
         "cardiovascular",
         "ómicas",
         "diabetes",
         "visualización",
         "dimensionalidad",
+        "validación",
         "deep learning",
         "regresión",
         "IA"
@@ -259,10 +285,13 @@
       ],
       "topics": [
         "nutrición",
+        "ensayos clínicos",
         "metabolómica",
         "microbiota",
+        "predicción",
         "metabolitos",
         "ómicas",
+        "nutrición de precisión",
         "regresión",
         "IA"
       ]
@@ -285,14 +314,20 @@
       ],
       "topics": [
         "nutrición",
+        "ensayos clínicos",
         "metabolómica",
+        "biomarcadores",
         "dieta mediterránea",
         "microbiota",
+        "cohortes",
+        "composición corporal",
         "metabolitos",
         "cardiovascular",
         "ómicas",
         "síndrome metabólico",
         "actividad física",
+        "nutrición de precisión",
+        "validación",
         "inflamación",
         "publicaciones"
       ]
@@ -317,10 +352,14 @@
         "machine learning",
         "nutrición",
         "metabolómica",
+        "biomarcadores",
+        "cohortes",
+        "predicción",
         "metabolitos",
         "ómicas",
         "diabetes",
         "actividad física",
+        "nutrición de precisión",
         "mortalidad"
       ]
     },
@@ -343,8 +382,10 @@
       "topics": [
         "nutrición",
         "metabolómica",
+        "biomarcadores",
         "microbiota",
         "ómicas",
+        "nutrición de precisión",
         "publicaciones"
       ]
     },
@@ -367,14 +408,19 @@
       "topics": [
         "machine learning",
         "nutrición",
+        "ensayos clínicos",
         "metabolómica",
+        "biomarcadores",
         "dieta mediterránea",
         "microbiota",
+        "cohortes",
         "mujeres",
+        "predicción",
         "metabolitos",
         "ómicas",
         "diabetes",
         "visualización",
+        "validación",
         "regresión"
       ]
     },
@@ -397,10 +443,14 @@
       "topics": [
         "nutrición",
         "metabolómica",
+        "biomarcadores",
         "microbiota",
+        "cohortes",
+        "predicción",
         "metabolitos",
         "ómicas",
         "diabetes",
+        "validación",
         "IA"
       ]
     },
@@ -425,9 +475,12 @@
         "R",
         "metabolómica",
         "Python",
+        "cohortes",
+        "predicción",
         "ómicas",
         "visualización",
         "dimensionalidad",
+        "validación",
         "deep learning",
         "IA"
       ]
@@ -457,6 +510,7 @@
       ],
       "topics": [
         "R",
+        "predicción",
         "regresión"
       ]
     },
@@ -483,7 +537,8 @@
       ],
       "topics": [
         "R",
-        "supervivencia"
+        "supervivencia",
+        "predicción"
       ]
     },
     {
@@ -536,7 +591,9 @@
       ],
       "topics": [
         "R",
+        "cohortes",
         "supervivencia",
+        "predicción",
         "regresión"
       ]
     },
@@ -563,6 +620,7 @@
       ],
       "topics": [
         "R",
+        "predicción",
         "visualización",
         "regresión"
       ]
@@ -667,7 +725,9 @@
       "year": "2026",
       "tags": [],
       "topics": [
-        "nutrición"
+        "nutrición",
+        "predicción",
+        "nutrición de precisión"
       ]
     },
     {
@@ -740,6 +800,7 @@
       "tags": [],
       "topics": [
         "metabolómica",
+        "biomarcadores",
         "ómicas",
         "diabetes",
         "mortalidad"
@@ -765,6 +826,7 @@
       "tags": [],
       "topics": [
         "obesidad",
+        "composición corporal",
         "diabetes",
         "envejecimiento",
         "síndrome metabólico"
@@ -866,6 +928,7 @@
       "topics": [
         "nutrición",
         "obesidad",
+        "composición corporal",
         "envejecimiento",
         "síndrome metabólico",
         "actividad física"
@@ -891,7 +954,9 @@
       "tags": [],
       "topics": [
         "obesidad",
-        "envejecimiento"
+        "composición corporal",
+        "envejecimiento",
+        "cognición"
       ]
     },
     {
@@ -912,7 +977,9 @@
       "originalTitle": "Plasma neurology-related proteins associated with cognition are modulated by lifestyle in adults.",
       "year": "2025",
       "tags": [],
-      "topics": []
+      "topics": [
+        "cognición"
+      ]
     },
     {
       "title": "Comparison of an Energy-Reduced Mediterranean Diet and Physical Activity Versus an Ad Libitum Mediterranean Diet in the Prevention of Type 2 Diabetes : A Secondary Analysis of a Randomized Controlled Trial.",
@@ -934,6 +1001,7 @@
       "tags": [],
       "topics": [
         "nutrición",
+        "ensayos clínicos",
         "dieta mediterránea",
         "diabetes",
         "actividad física"
@@ -983,7 +1051,8 @@
       "topics": [
         "nutrición",
         "dieta mediterránea",
-        "obesidad"
+        "obesidad",
+        "composición corporal"
       ]
     },
     {
@@ -1006,6 +1075,7 @@
       "tags": [],
       "topics": [
         "nutrición",
+        "ensayos clínicos",
         "dieta mediterránea",
         "envejecimiento",
         "actividad física"
@@ -1031,6 +1101,10 @@
       "tags": [],
       "topics": [
         "PREDIMED",
+        "ensayos clínicos",
+        "biomarcadores",
+        "cohortes",
+        "predicción",
         "metabolitos",
         "mortalidad"
       ]
@@ -1055,6 +1129,7 @@
       "tags": [],
       "topics": [
         "nutrición",
+        "ensayos clínicos",
         "cardiovascular"
       ]
     },
@@ -1078,6 +1153,7 @@
       "tags": [],
       "topics": [
         "PREDIMED",
+        "cohortes",
         "envejecimiento",
         "síndrome metabólico"
       ]
@@ -1102,6 +1178,7 @@
       "tags": [],
       "topics": [
         "PREDIMED",
+        "ensayos clínicos",
         "microbiota"
       ]
     },
@@ -1125,6 +1202,7 @@
       "tags": [],
       "topics": [
         "nutrición",
+        "ensayos clínicos",
         "metabolómica",
         "dieta mediterránea",
         "microbiota",
@@ -1177,6 +1255,7 @@
       "topics": [
         "nutrición",
         "PREDIMED",
+        "ensayos clínicos",
         "dieta mediterránea",
         "envejecimiento"
       ]
@@ -1224,6 +1303,7 @@
       "year": "2024",
       "tags": [],
       "topics": [
+        "predicción",
         "metabolitos",
         "síndrome metabólico"
       ]
@@ -1248,6 +1328,7 @@
       "tags": [],
       "topics": [
         "nutrición",
+        "biomarcadores",
         "dieta mediterránea",
         "cardiovascular"
       ]
@@ -1273,7 +1354,9 @@
       "topics": [
         "nutrición",
         "PREDIMED",
+        "ensayos clínicos",
         "dieta mediterránea",
+        "composición corporal",
         "actividad física"
       ]
     },
@@ -1297,7 +1380,9 @@
       "tags": [],
       "topics": [
         "PREDIMED",
+        "cohortes",
         "obesidad",
+        "composición corporal",
         "envejecimiento",
         "síndrome metabólico"
       ]
@@ -1345,6 +1430,8 @@
       "year": "2023",
       "tags": [],
       "topics": [
+        "cohortes",
+        "cognición",
         "síndrome metabólico",
         "actividad física"
       ]
@@ -1369,6 +1456,7 @@
       "tags": [],
       "topics": [
         "PREDIMED",
+        "ensayos clínicos",
         "microbiota"
       ]
     },
@@ -1415,6 +1503,7 @@
       "tags": [],
       "topics": [
         "obesidad",
+        "cognición",
         "síndrome metabólico"
       ]
     },
@@ -1438,7 +1527,9 @@
       "tags": [],
       "topics": [
         "nutrición",
-        "PREDIMED"
+        "PREDIMED",
+        "ensayos clínicos",
+        "composición corporal"
       ]
     },
     {
@@ -1460,7 +1551,8 @@
       "year": "2022",
       "tags": [],
       "topics": [
-        "PREDIMED"
+        "PREDIMED",
+        "ensayos clínicos"
       ]
     },
     {
@@ -1503,6 +1595,7 @@
       "tags": [],
       "topics": [
         "nutrición",
+        "composición corporal",
         "síndrome metabólico",
         "inflamación"
       ]
@@ -1622,6 +1715,7 @@
       "topics": [
         "nutrición",
         "PREDIMED",
+        "ensayos clínicos",
         "dieta mediterránea",
         "cardiovascular"
       ]
@@ -1645,7 +1739,8 @@
       "year": "2022",
       "tags": [],
       "topics": [
-        "nutrición"
+        "nutrición",
+        "composición corporal"
       ]
     },
     {
@@ -1668,7 +1763,8 @@
       "tags": [],
       "topics": [
         "nutrición",
-        "envejecimiento"
+        "envejecimiento",
+        "cognición"
       ]
     },
     {
@@ -1714,6 +1810,7 @@
       "topics": [
         "nutrición",
         "PREDIMED",
+        "ensayos clínicos",
         "dieta mediterránea"
       ]
     },
@@ -1785,7 +1882,9 @@
       "topics": [
         "nutrición",
         "PREDIMED",
-        "dieta mediterránea"
+        "ensayos clínicos",
+        "dieta mediterránea",
+        "cognición"
       ]
     },
     {
@@ -1858,6 +1957,7 @@
       "tags": [],
       "topics": [
         "nutrición",
+        "composición corporal",
         "metabolitos"
       ]
     },
@@ -1881,6 +1981,7 @@
       "tags": [],
       "topics": [
         "nutrición",
+        "ensayos clínicos",
         "dieta mediterránea",
         "microbiota",
         "metabolitos"
@@ -1906,6 +2007,7 @@
       "tags": [],
       "topics": [
         "obesidad",
+        "composición corporal",
         "metabolitos"
       ]
     },
@@ -2045,7 +2147,9 @@
       "year": "2020",
       "tags": [],
       "topics": [
-        "nutrición"
+        "nutrición",
+        "ensayos clínicos",
+        "cohortes"
       ]
     },
     {
@@ -2067,7 +2171,8 @@
       "year": "2019",
       "tags": [],
       "topics": [
-        "metabolitos"
+        "metabolitos",
+        "validación"
       ]
     },
     {
@@ -2113,7 +2218,9 @@
       "tags": [],
       "topics": [
         "nutrición",
-        "obesidad"
+        "obesidad",
+        "composición corporal",
+        "predicción"
       ]
     },
     {
@@ -2135,7 +2242,8 @@
       "year": "2019",
       "tags": [],
       "topics": [
-        "nutrición"
+        "nutrición",
+        "ensayos clínicos"
       ]
     },
     {
@@ -2182,7 +2290,9 @@
       "year": "2019",
       "tags": [],
       "topics": [
-        "PREDIMED"
+        "PREDIMED",
+        "ensayos clínicos",
+        "cohortes"
       ]
     },
     {
@@ -2206,6 +2316,7 @@
       "topics": [
         "nutrición",
         "PREDIMED",
+        "ensayos clínicos",
         "dieta mediterránea",
         "cardiovascular",
         "diabetes",
@@ -2233,6 +2344,7 @@
       "topics": [
         "nutrición",
         "PREDIMED",
+        "ensayos clínicos",
         "dieta mediterránea"
       ]
     },
@@ -2302,7 +2414,8 @@
       "year": "2017",
       "tags": [],
       "topics": [
-        "nutrición"
+        "nutrición",
+        "ensayos clínicos"
       ]
     },
     {
@@ -2325,7 +2438,8 @@
       "tags": [],
       "topics": [
         "nutrición",
-        "PREDIMED"
+        "PREDIMED",
+        "ensayos clínicos"
       ]
     }
   ],
@@ -2782,6 +2896,7 @@
       "year": "2026",
       "tags": [],
       "topics": [
+        "biomarcadores",
         "diabetes",
         "mortalidad"
       ]
@@ -2810,6 +2925,7 @@
       "year": "2026",
       "tags": [],
       "topics": [
+        "biomarcadores",
         "diabetes",
         "mortalidad"
       ]
@@ -2824,6 +2940,7 @@
       "year": "2026",
       "tags": [],
       "topics": [
+        "biomarcadores",
         "diabetes"
       ]
     },
@@ -2837,6 +2954,7 @@
       "year": "2026",
       "tags": [],
       "topics": [
+        "biomarcadores",
         "diabetes",
         "mortalidad"
       ]
@@ -2851,6 +2969,7 @@
       "year": "2026",
       "tags": [],
       "topics": [
+        "biomarcadores",
         "diabetes"
       ]
     },
@@ -2864,6 +2983,7 @@
       "year": "2026",
       "tags": [],
       "topics": [
+        "biomarcadores",
         "diabetes",
         "mortalidad"
       ]
@@ -3047,7 +3167,9 @@
       "year": "2025",
       "tags": [],
       "topics": [
-        "obesidad"
+        "obesidad",
+        "composición corporal",
+        "cognición"
       ]
     },
     {
@@ -3060,7 +3182,9 @@
       "year": "2025",
       "tags": [],
       "topics": [
-        "obesidad"
+        "obesidad",
+        "composición corporal",
+        "cognición"
       ]
     },
     {
@@ -3073,7 +3197,9 @@
       "year": "2025",
       "tags": [],
       "topics": [
-        "obesidad"
+        "obesidad",
+        "composición corporal",
+        "cognición"
       ]
     },
     {
@@ -3086,7 +3212,9 @@
       "year": "2025",
       "tags": [],
       "topics": [
-        "obesidad"
+        "obesidad",
+        "composición corporal",
+        "cognición"
       ]
     },
     {
@@ -3099,7 +3227,9 @@
       "year": "2025",
       "tags": [],
       "topics": [
-        "obesidad"
+        "obesidad",
+        "composición corporal",
+        "cognición"
       ]
     },
     {
@@ -3358,7 +3488,9 @@
       "year": "2024",
       "tags": [],
       "topics": [
-        "nutrición"
+        "nutrición",
+        "predicción",
+        "cognición"
       ]
     },
     {
@@ -3371,7 +3503,8 @@
       "year": "2024",
       "tags": [],
       "topics": [
-        "nutrición"
+        "nutrición",
+        "cognición"
       ]
     },
     {
@@ -3384,7 +3517,8 @@
       "year": "2024",
       "tags": [],
       "topics": [
-        "nutrición"
+        "nutrición",
+        "cognición"
       ]
     },
     {
@@ -3647,6 +3781,7 @@
       "topics": [
         "nutrición",
         "dieta mediterránea",
+        "composición corporal",
         "actividad física"
       ]
     },
@@ -3662,6 +3797,7 @@
       "topics": [
         "nutrición",
         "dieta mediterránea",
+        "composición corporal",
         "actividad física"
       ]
     },
@@ -3730,7 +3866,10 @@
       "originalTitle": "Identifican biomarcadores para pronosticar precozmente el deterioro cognitivo en personas mayores",
       "year": "2023",
       "tags": [],
-      "topics": []
+      "topics": [
+        "biomarcadores",
+        "cognición"
+      ]
     },
     {
       "title": "Identifiquen biomarcadors per pronosticar precoçment el deteriorament cognitiu en persones grans",
@@ -3741,7 +3880,10 @@
       "originalTitle": "Identifiquen biomarcadors per pronosticar precoçment el deteriorament cognitiu en persones grans",
       "year": "2023",
       "tags": [],
-      "topics": []
+      "topics": [
+        "biomarcadores",
+        "cognición"
+      ]
     },
     {
       "title": "Identifiquen biomarcadors per pronosticar precoçment el deteriorament cognitiu en persones grans",
@@ -3752,7 +3894,10 @@
       "originalTitle": "Identifiquen biomarcadors per pronosticar precoçment el deteriorament cognitiu en persones grans",
       "year": "2023",
       "tags": [],
-      "topics": []
+      "topics": [
+        "biomarcadores",
+        "cognición"
+      ]
     },
     {
       "title": "Els Premis de Compromís Social Immaculada Sastre Miró reconeixen els treballs de tres estudiants de Dret, Nutrició i Enginyeria",
