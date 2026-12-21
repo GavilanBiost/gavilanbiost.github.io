@@ -210,5 +210,70 @@
       "year": "2026",
       "tags": []
     }
+  ],
+  "proyectos": [
+    {
+      "title": "Código de R utilizado en publicaciones científicas",
+      "url": "https://github.com/GavilanBiost/publicaciones",
+      "meta": "GITHUB · R",
+      "description": "Código de análisis estadístico reproducible usado en publicaciones científicas, con scripts de R para metabolómica, estudios de nutrición y datos ómicos.",
+      "links": [
+        {
+          "label": "Ver repositorio",
+          "url": "https://github.com/GavilanBiost/publicaciones"
+        }
+      ],
+      "originalTitle": "Código de R utilizado en publicaciones científicas",
+      "year": "",
+      "tags": [
+        "R",
+        "publicaciones",
+        "metabolómica",
+        "nutrición"
+      ]
+    },
+    {
+      "title": "Representación de mujeres en publicaciones científicas",
+      "url": "https://github.com/GavilanBiost/Representacion_de_mujeres_en_publicaciones_cientificas",
+      "meta": "GITHUB · JAVASCRIPT / R",
+      "description": "Análisis interactivo de la representación de las mujeres como autoras de publicaciones científicas. Visualizaciones en Observable y análisis en R para explorar la brecha de género en la autoría científica.",
+      "links": [
+        {
+          "label": "Ver visualización",
+          "url": "https://observablehq.com/embed/038d1256a8a2dbea@263?cell="
+        },
+        {
+          "label": "Ver repositorio",
+          "url": "https://github.com/GavilanBiost/Representacion_de_mujeres_en_publicaciones_cientificas"
+        }
+      ],
+      "originalTitle": "Representación de mujeres en publicaciones científicas",
+      "year": "",
+      "tags": [
+        "mujeres",
+        "publicaciones",
+        "visualización"
+      ]
+    },
+    {
+      "title": "HIDRIX: Gemelo Digital Hídrico",
+      "url": "https://github.com/GavilanBiost/HIDRIX",
+      "meta": "GITHUB · PYTHON",
+      "description": "Análisis y visualización de la vulnerabilidad hídrica en el área metropolitana de Barcelona. Datos operativos, socioeconómicos y climáticos alimentan un Índice de Vulnerabilidad Hídrica con machine learning y cuadros de mando interactivos en Dash/Plotly.",
+      "links": [
+        {
+          "label": "Ver repositorio",
+          "url": "https://github.com/GavilanBiost/HIDRIX"
+        }
+      ],
+      "originalTitle": "HIDRIX: Gemelo Digital Hídrico",
+      "year": "",
+      "tags": [
+        "HIDRIX",
+        "Python",
+        "agua",
+        "machine learning"
+      ]
+    }
   ]
 }

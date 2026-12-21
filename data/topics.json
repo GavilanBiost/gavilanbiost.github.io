@@ -1,110 +1,137 @@
 [
-  [
-    "machine learning",
-    0
-  ],
-  [
-    "nutrición",
-    1
-  ],
-  [
-    "PREDIMED",
-    1
-  ],
-  [
-    "R",
-    0
-  ],
-  [
-    "metabolómica",
-    0
-  ],
-  [
-    "Python",
-    0
-  ],
-  [
-    "dieta mediterránea",
-    1
-  ],
-  [
-    "microbiota",
-    1
-  ],
-  [
-    "HIDRIX",
-    0
-  ],
-  [
-    "obesidad",
-    1
-  ],
-  [
-    "mujeres",
-    0
-  ],
-  [
-    "supervivencia",
-    0
-  ],
-  [
-    "metabolitos",
-    0
-  ],
-  [
-    "cardiovascular",
-    1
-  ],
-  [
-    "ómicas",
-    0
-  ],
-  [
-    "diabetes",
-    1
-  ],
-  [
-    "envejecimiento",
-    0
-  ],
-  [
-    "visualización",
-    0
-  ],
-  [
-    "síndrome metabólico",
-    0
-  ],
-  [
-    "actividad física",
-    0
-  ],
-  [
-    "dimensionalidad",
-    0
-  ],
-  [
-    "deep learning",
-    0
-  ],
-  [
-    "inflamación",
-    0
-  ],
-  [
-    "mortalidad",
-    0
-  ],
-  [
-    "regresión",
-    0
-  ],
-  [
-    "IA",
-    0
-  ],
-  [
-    "publicaciones",
-    0
-  ]
+  {
+    "label": "machine learning",
+    "count": 10,
+    "weight": 0.5022
+  },
+  {
+    "label": "nutrición",
+    "count": 98,
+    "weight": 1.0
+  },
+  {
+    "label": "PREDIMED",
+    "count": 23,
+    "weight": 0.68386
+  },
+  {
+    "label": "R",
+    "count": 14,
+    "weight": 0.57559
+  },
+  {
+    "label": "metabolómica",
+    "count": 18,
+    "weight": 0.6304
+  },
+  {
+    "label": "Python",
+    "count": 3,
+    "weight": 0.23961
+  },
+  {
+    "label": "dieta mediterránea",
+    "count": 33,
+    "weight": 0.7626
+  },
+  {
+    "label": "microbiota",
+    "count": 28,
+    "weight": 0.72677
+  },
+  {
+    "label": "HIDRIX",
+    "count": 1,
+    "weight": 0.0
+  },
+  {
+    "label": "obesidad",
+    "count": 21,
+    "weight": 0.66402
+  },
+  {
+    "label": "mujeres",
+    "count": 8,
+    "weight": 0.45353
+  },
+  {
+    "label": "supervivencia",
+    "count": 3,
+    "weight": 0.23961
+  },
+  {
+    "label": "metabolitos",
+    "count": 25,
+    "weight": 0.70205
+  },
+  {
+    "label": "cardiovascular",
+    "count": 25,
+    "weight": 0.70205
+  },
+  {
+    "label": "ómicas",
+    "count": 23,
+    "weight": 0.68386
+  },
+  {
+    "label": "diabetes",
+    "count": 32,
+    "weight": 0.75589
+  },
+  {
+    "label": "envejecimiento",
+    "count": 12,
+    "weight": 0.54197
+  },
+  {
+    "label": "visualización",
+    "count": 9,
+    "weight": 0.47922
+  },
+  {
+    "label": "síndrome metabólico",
+    "count": 13,
+    "weight": 0.55943
+  },
+  {
+    "label": "actividad física",
+    "count": 22,
+    "weight": 0.67417
+  },
+  {
+    "label": "dimensionalidad",
+    "count": 5,
+    "weight": 0.35102
+  },
+  {
+    "label": "deep learning",
+    "count": 4,
+    "weight": 0.30236
+  },
+  {
+    "label": "inflamación",
+    "count": 5,
+    "weight": 0.35102
+  },
+  {
+    "label": "mortalidad",
+    "count": 14,
+    "weight": 0.57559
+  },
+  {
+    "label": "regresión",
+    "count": 10,
+    "weight": 0.5022
+  },
+  {
+    "label": "IA",
+    "count": 7,
+    "weight": 0.42441
+  },
+  {
+    "label": "publicaciones",
+    "count": 5,
+    "weight": 0.35102
+  }
 ]

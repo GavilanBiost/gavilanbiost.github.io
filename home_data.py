@@ -19,8 +19,8 @@ Se escriben dos archivos con la misma forma de tarjeta:
 - data/topics.json: la nube de temas, recalculada a partir de todo el contenido
   indexado (ver topics.py).
 
-Las secciones que no aparezcan usan el contenido incluido en el bundle, de modo
-que 'proyectos' se sigue manteniendo a mano desde el proyecto React.
+Los proyectos se mantienen en la sección proyectos de data/home-content.json.
+Se incluyen también en el índice para que las búsquedas cubran la misma nube.
 """
 
 import json
@@ -32,6 +32,7 @@ import topics
 
 HOME_DATA_PATH = Path("data/home-content.json")
 SEARCH_INDEX_PATH = Path("data/search-index.json")
+TOPICS_PATH = Path("data/topics.json")
 COUNTS_PATH = Path("data/content-counts.json")
 MAX_HOME_CARDS = 3
 HOME_HTML_PATH = Path("index.html")
@@ -60,6 +61,13 @@ def refresh_static_home():
             for card in cards
         )
         content = pattern.sub(lambda m: m[1] + "\n" + rendered + "\n" + m[2], content)
+    cloud = _read_json(TOPICS_PATH)
+    if cloud:
+        content = re.sub(
+            r'(<div class="tag-cloud">).*?(</div>)',
+            lambda m: m[1] + "\n" + topics.render_cloud(cloud) + "\n" + m[2],
+            content, count=1, flags=re.DOTALL,
+        )
     count = read_counts().get("publicaciones")
     if count is not None:
         content = re.sub(
@@ -128,15 +136,13 @@ def update_section(section_id, cards):
 
     index = read_search_index()
     index[section_id] = cards
+    if "proyectos" in home:
+        index["proyectos"] = [dict(card) for card in home["proyectos"]]
+    cloud = topics.index_topics(index)
     _write_json(SEARCH_INDEX_PATH, index)
+    _write_json(TOPICS_PATH, cloud)
 
-    counts = read_counts()
-    counts[section_id] = len(cards)
-    _write_json(COUNTS_PATH, counts)
-
-    # La nube de temas mira TODO el índice, así que se recalcula al vuelo cada vez
-    # que cambia cualquier sección.
-    topics.update_topics()
+    _write_json(COUNTS_PATH, {key: len(items) for key, items in index.items()})
     refresh_static_home()
 
     return len(home[section_id])

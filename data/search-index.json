@@ -15,6 +15,20 @@
       "year": "2026",
       "tags": [
         "blog"
+      ],
+      "topics": [
+        "nutrición",
+        "PREDIMED",
+        "dieta mediterránea",
+        "obesidad",
+        "supervivencia",
+        "cardiovascular",
+        "ómicas",
+        "envejecimiento",
+        "síndrome metabólico",
+        "actividad física",
+        "mortalidad",
+        "regresión"
       ]
     },
     {
@@ -32,6 +46,14 @@
       "year": "2026",
       "tags": [
         "blog"
+      ],
+      "topics": [
+        "machine learning",
+        "nutrición",
+        "metabolitos",
+        "ómicas",
+        "dimensionalidad",
+        "mortalidad"
       ]
     },
     {
@@ -49,6 +71,15 @@
       "year": "2026",
       "tags": [
         "blog"
+      ],
+      "topics": [
+        "machine learning",
+        "nutrición",
+        "R",
+        "metabolómica",
+        "metabolitos",
+        "cardiovascular",
+        "ómicas"
       ]
     },
     {
@@ -66,6 +97,14 @@
       "year": "2026",
       "tags": [
         "blog"
+      ],
+      "topics": [
+        "nutrición",
+        "metabolómica",
+        "metabolitos",
+        "ómicas",
+        "actividad física",
+        "publicaciones"
       ]
     },
     {
@@ -83,6 +122,17 @@
       "year": "2026",
       "tags": [
         "blog"
+      ],
+      "topics": [
+        "machine learning",
+        "nutrición",
+        "metabolómica",
+        "ómicas",
+        "diabetes",
+        "deep learning",
+        "mortalidad",
+        "regresión",
+        "IA"
       ]
     },
     {
@@ -100,6 +150,14 @@
       "year": "2026",
       "tags": [
         "blog"
+      ],
+      "topics": [
+        "metabolómica",
+        "microbiota",
+        "metabolitos",
+        "ómicas",
+        "diabetes",
+        "inflamación"
       ]
     },
     {
@@ -117,6 +175,14 @@
       "year": "2026",
       "tags": [
         "blog"
+      ],
+      "topics": [
+        "metabolitos",
+        "ómicas",
+        "dimensionalidad",
+        "deep learning",
+        "regresión",
+        "IA"
       ]
     },
     {
@@ -134,6 +200,14 @@
       "year": "2026",
       "tags": [
         "blog"
+      ],
+      "topics": [
+        "machine learning",
+        "nutrición",
+        "R",
+        "metabolómica",
+        "ómicas",
+        "IA"
       ]
     },
     {
@@ -151,6 +225,20 @@
       "year": "2026",
       "tags": [
         "blog"
+      ],
+      "topics": [
+        "machine learning",
+        "R",
+        "Python",
+        "metabolitos",
+        "cardiovascular",
+        "ómicas",
+        "diabetes",
+        "visualización",
+        "dimensionalidad",
+        "deep learning",
+        "regresión",
+        "IA"
       ]
     },
     {
@@ -168,6 +256,15 @@
       "year": "2026",
       "tags": [
         "blog"
+      ],
+      "topics": [
+        "nutrición",
+        "metabolómica",
+        "microbiota",
+        "metabolitos",
+        "ómicas",
+        "regresión",
+        "IA"
       ]
     },
     {
@@ -185,6 +282,19 @@
       "year": "2026",
       "tags": [
         "blog"
+      ],
+      "topics": [
+        "nutrición",
+        "metabolómica",
+        "dieta mediterránea",
+        "microbiota",
+        "metabolitos",
+        "cardiovascular",
+        "ómicas",
+        "síndrome metabólico",
+        "actividad física",
+        "inflamación",
+        "publicaciones"
       ]
     },
     {
@@ -202,6 +312,16 @@
       "year": "2026",
       "tags": [
         "blog"
+      ],
+      "topics": [
+        "machine learning",
+        "nutrición",
+        "metabolómica",
+        "metabolitos",
+        "ómicas",
+        "diabetes",
+        "actividad física",
+        "mortalidad"
       ]
     },
     {
@@ -219,6 +339,13 @@
       "year": "2026",
       "tags": [
         "blog"
+      ],
+      "topics": [
+        "nutrición",
+        "metabolómica",
+        "microbiota",
+        "ómicas",
+        "publicaciones"
       ]
     },
     {
@@ -236,6 +363,19 @@
       "year": "2026",
       "tags": [
         "blog"
+      ],
+      "topics": [
+        "machine learning",
+        "nutrición",
+        "metabolómica",
+        "dieta mediterránea",
+        "microbiota",
+        "mujeres",
+        "metabolitos",
+        "ómicas",
+        "diabetes",
+        "visualización",
+        "regresión"
       ]
     },
     {
@@ -253,6 +393,15 @@
       "year": "2026",
       "tags": [
         "blog"
+      ],
+      "topics": [
+        "nutrición",
+        "metabolómica",
+        "microbiota",
+        "metabolitos",
+        "ómicas",
+        "diabetes",
+        "IA"
       ]
     },
     {
@@ -270,6 +419,17 @@
       "year": "2026",
       "tags": [
         "blog"
+      ],
+      "topics": [
+        "machine learning",
+        "R",
+        "metabolómica",
+        "Python",
+        "ómicas",
+        "visualización",
+        "dimensionalidad",
+        "deep learning",
+        "IA"
       ]
     }
   ],
@@ -294,6 +454,10 @@
       "tags": [
         "r",
         "regresión lineal"
+      ],
+      "topics": [
+        "R",
+        "regresión"
       ]
     },
     {
@@ -315,6 +479,10 @@
       "year": "2026",
       "tags": [
         "r",
+        "supervivencia"
+      ],
+      "topics": [
+        "R",
         "supervivencia"
       ]
     },
@@ -338,6 +506,11 @@
       "tags": [
         "r",
         "reducción de dimensionalidad"
+      ],
+      "topics": [
+        "R",
+        "visualización",
+        "dimensionalidad"
       ]
     },
     {
@@ -360,6 +533,11 @@
       "tags": [
         "r",
         "supervivencia y casos-controles"
+      ],
+      "topics": [
+        "R",
+        "supervivencia",
+        "regresión"
       ]
     },
     {
@@ -382,6 +560,11 @@
       "tags": [
         "r",
         "métricas de error"
+      ],
+      "topics": [
+        "R",
+        "visualización",
+        "regresión"
       ]
     },
     {
@@ -404,6 +587,10 @@
       "tags": [
         "r",
         "computación en paralelo"
+      ],
+      "topics": [
+        "R",
+        "visualización"
       ]
     },
     {
@@ -425,6 +612,12 @@
       "year": "2026",
       "tags": [
         "r",
+        "regresión"
+      ],
+      "topics": [
+        "R",
+        "cardiovascular",
+        "visualización",
         "regresión"
       ]
     },
@@ -448,6 +641,9 @@
       "tags": [
         "r",
         "estadística"
+      ],
+      "topics": [
+        "R"
       ]
     }
   ],
@@ -469,7 +665,10 @@
       ],
       "originalTitle": "Precision Nutrition at a Crossroads: From Biological Prediction to Contextual Implementation.",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "Metabolomic profiling of ultra-processed food consumption and cardiovascular risk in Spanish preschool children: a cross-sectional study.",
@@ -488,7 +687,13 @@
       ],
       "originalTitle": "Metabolomic profiling of ultra-processed food consumption and cardiovascular risk in Spanish preschool children: a cross-sectional study.",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "metabolómica",
+        "cardiovascular",
+        "ómicas"
+      ]
     },
     {
       "title": "The Role of the Gut Microbiome in the Relationship Between the Mediterranean Diet and Cardiovascular Disease Risk.",
@@ -507,7 +712,13 @@
       ],
       "originalTitle": "The Role of the Gut Microbiome in the Relationship Between the Mediterranean Diet and Cardiovascular Disease Risk.",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "microbiota",
+        "cardiovascular"
+      ]
     },
     {
       "title": "Reply to letter to the editor: Metabolomic signatures of type 2 diabetes and mortality: Methodological considerations and unresolved questions.",
@@ -526,7 +737,13 @@
       ],
       "originalTitle": "Reply to letter to the editor: Metabolomic signatures of type 2 diabetes and mortality: Methodological considerations and unresolved questions.",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "metabolómica",
+        "ómicas",
+        "diabetes",
+        "mortalidad"
+      ]
     },
     {
       "title": "Long-term Air Pollution and Overall and Regional Body Composition in Older Adults With Overweight or Obesity and Metabolic Syndrome.",
@@ -545,7 +762,13 @@
       ],
       "originalTitle": "Long-term Air Pollution and Overall and Regional Body Composition in Older Adults With Overweight or Obesity and Metabolic Syndrome.",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "obesidad",
+        "diabetes",
+        "envejecimiento",
+        "síndrome metabólico"
+      ]
     },
     {
       "title": "Metabolomics profiles of type 2 diabetes and insulin resistance and their associations with total mortality.",
@@ -564,7 +787,13 @@
       ],
       "originalTitle": "Metabolomics profiles of type 2 diabetes and insulin resistance and their associations with total mortality.",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "metabolómica",
+        "ómicas",
+        "diabetes",
+        "mortalidad"
+      ]
     },
     {
       "title": "Inflammatory dietary potential and gut microbiota in older adults with overweight or obesity and metabolic syndrome.",
@@ -583,7 +812,15 @@
       ],
       "originalTitle": "Inflammatory dietary potential and gut microbiota in older adults with overweight or obesity and metabolic syndrome.",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "microbiota",
+        "obesidad",
+        "envejecimiento",
+        "síndrome metabólico",
+        "inflamación"
+      ]
     },
     {
       "title": "The Gut Microbiota as a Mediator in the Relationship Between Dietary Patterns and Depression.",
@@ -602,7 +839,11 @@
       ],
       "originalTitle": "The Gut Microbiota as a Mediator in the Relationship Between Dietary Patterns and Depression.",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "microbiota"
+      ]
     },
     {
       "title": "Combined versus Individual Effects of Dietary Energy Reduction and Physical Activity on Body Composition in Older Adults with Metabolic Syndrome.",
@@ -621,7 +862,14 @@
       ],
       "originalTitle": "Combined versus Individual Effects of Dietary Energy Reduction and Physical Activity on Body Composition in Older Adults with Metabolic Syndrome.",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "obesidad",
+        "envejecimiento",
+        "síndrome metabólico",
+        "actividad física"
+      ]
     },
     {
       "title": "Sarcopenic Obesity and Longitudinal Trajectories on Cognitive Performance and Subtle Cognitive Impairment Over 6 Years in Older Adults.",
@@ -640,7 +888,11 @@
       ],
       "originalTitle": "Sarcopenic Obesity and Longitudinal Trajectories on Cognitive Performance and Subtle Cognitive Impairment Over 6 Years in Older Adults.",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "obesidad",
+        "envejecimiento"
+      ]
     },
     {
       "title": "Plasma neurology-related proteins associated with cognition are modulated by lifestyle in adults.",
@@ -659,7 +911,8 @@
       ],
       "originalTitle": "Plasma neurology-related proteins associated with cognition are modulated by lifestyle in adults.",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Comparison of an Energy-Reduced Mediterranean Diet and Physical Activity Versus an Ad Libitum Mediterranean Diet in the Prevention of Type 2 Diabetes : A Secondary Analysis of a Randomized Controlled Trial.",
@@ -678,7 +931,13 @@
       ],
       "originalTitle": "Comparison of an Energy-Reduced Mediterranean Diet and Physical Activity Versus an Ad Libitum Mediterranean Diet in the Prevention of Type 2 Diabetes : A Secondary Analysis of a Randomized Controlled Trial.",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "diabetes",
+        "actividad física"
+      ]
     },
     {
       "title": "Multi-omics approach identifies gut microbiota variations associated with depression.",
@@ -697,7 +956,11 @@
       ],
       "originalTitle": "Multi-omics approach identifies gut microbiota variations associated with depression.",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "microbiota",
+        "ómicas"
+      ]
     },
     {
       "title": "Cross-sectional associations between Mediterranean diet and body composition in preschool children. CORAL study.",
@@ -716,7 +979,12 @@
       ],
       "originalTitle": "Cross-sectional associations between Mediterranean diet and body composition in preschool children. CORAL study.",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "obesidad"
+      ]
     },
     {
       "title": "Mediterranean Diet, Physical Activity, and Bone Health in Older Adults: A Secondary Analysis of a Randomized Clinical Trial.",
@@ -735,7 +1003,13 @@
       ],
       "originalTitle": "Mediterranean Diet, Physical Activity, and Bone Health in Older Adults: A Secondary Analysis of a Randomized Clinical Trial.",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "envejecimiento",
+        "actividad física"
+      ]
     },
     {
       "title": "A multi-metabolite signature robustly predicts long-term mortality in the PREDIMED trial and several US cohorts.",
@@ -754,7 +1028,12 @@
       ],
       "originalTitle": "A multi-metabolite signature robustly predicts long-term mortality in the PREDIMED trial and several US cohorts.",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "PREDIMED",
+        "metabolitos",
+        "mortalidad"
+      ]
     },
     {
       "title": "Effect of nut consumption on blood lipids: An updated systematic review and meta-analysis of randomized controlled trials.",
@@ -773,7 +1052,11 @@
       ],
       "originalTitle": "Effect of nut consumption on blood lipids: An updated systematic review and meta-analysis of randomized controlled trials.",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "cardiovascular"
+      ]
     },
     {
       "title": "Objectively Measured Sleep Duration and Health-Related Quality of Life in Older Adults with Metabolic Syndrome: A One-Year Longitudinal Analysis of the PREDIMED-Plus Cohort.",
@@ -792,7 +1075,12 @@
       ],
       "originalTitle": "Objectively Measured Sleep Duration and Health-Related Quality of Life in Older Adults with Metabolic Syndrome: A One-Year Longitudinal Analysis of the PREDIMED-Plus Cohort.",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "PREDIMED",
+        "envejecimiento",
+        "síndrome metabólico"
+      ]
     },
     {
       "title": "Gut microbiota dynamics and association with chronic kidney disease: A longitudinal study within the PREDIMED-Plus trial.",
@@ -811,7 +1099,11 @@
       ],
       "originalTitle": "Gut microbiota dynamics and association with chronic kidney disease: A longitudinal study within the PREDIMED-Plus trial.",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "PREDIMED",
+        "microbiota"
+      ]
     },
     {
       "title": "Effect of 1-year lifestyle intervention with energy-reduced Mediterranean diet and physical activity promotion on the gut metabolome and microbiota: a randomized clinical trial.",
@@ -830,7 +1122,15 @@
       ],
       "originalTitle": "Effect of 1-year lifestyle intervention with energy-reduced Mediterranean diet and physical activity promotion on the gut metabolome and microbiota: a randomized clinical trial.",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "metabolómica",
+        "dieta mediterránea",
+        "microbiota",
+        "ómicas",
+        "actividad física"
+      ]
     },
     {
       "title": "Plasma metabolite profile of legume consumption and future risk of type 2 diabetes and cardiovascular disease.",
@@ -849,7 +1149,12 @@
       ],
       "originalTitle": "Plasma metabolite profile of legume consumption and future risk of type 2 diabetes and cardiovascular disease.",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "metabolitos",
+        "cardiovascular",
+        "diabetes"
+      ]
     },
     {
       "title": "Intensive Weight-Loss Lifestyle Intervention Using Mediterranean Diet and COVID-19 Risk in Older Adults: Secondary Analysis of PREDIMED-Plus Trial.",
@@ -868,7 +1173,13 @@
       ],
       "originalTitle": "Intensive Weight-Loss Lifestyle Intervention Using Mediterranean Diet and COVID-19 Risk in Older Adults: Secondary Analysis of PREDIMED-Plus Trial.",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "PREDIMED",
+        "dieta mediterránea",
+        "envejecimiento"
+      ]
     },
     {
       "title": "Olive oil consumption, plasma metabolites, and risk of type 2 diabetes and cardiovascular disease.",
@@ -887,7 +1198,12 @@
       ],
       "originalTitle": "Olive oil consumption, plasma metabolites, and risk of type 2 diabetes and cardiovascular disease.",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "metabolitos",
+        "cardiovascular",
+        "diabetes"
+      ]
     },
     {
       "title": "Plasma metabolite predictors of metabolic syndrome incidence and reversion.",
@@ -906,7 +1222,11 @@
       ],
       "originalTitle": "Plasma metabolite predictors of metabolic syndrome incidence and reversion.",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "metabolitos",
+        "síndrome metabólico"
+      ]
     },
     {
       "title": "Adherence to the Mediterranean diet and nuclear magnetic resonance spectroscopy biomarkers in older individuals at high cardiovascular disease risk: cross-sectional and longitudinal analyses.",
@@ -925,7 +1245,12 @@
       ],
       "originalTitle": "Adherence to the Mediterranean diet and nuclear magnetic resonance spectroscopy biomarkers in older individuals at high cardiovascular disease risk: cross-sectional and longitudinal analyses.",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "cardiovascular"
+      ]
     },
     {
       "title": "An Energy-Reduced Mediterranean Diet, Physical Activity, and Body Composition: An Interim Subgroup Analysis of the PREDIMED-Plus Randomized Clinical Trial.",
@@ -944,7 +1269,13 @@
       ],
       "originalTitle": "An Energy-Reduced Mediterranean Diet, Physical Activity, and Body Composition: An Interim Subgroup Analysis of the PREDIMED-Plus Randomized Clinical Trial.",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "PREDIMED",
+        "dieta mediterránea",
+        "actividad física"
+      ]
     },
     {
       "title": "Association of adiposity and its changes over time with COVID-19 risk in older adults with overweight/obesity and metabolic syndrome: a longitudinal evaluation in the PREDIMED-Plus cohort.",
@@ -963,7 +1294,13 @@
       ],
       "originalTitle": "Association of adiposity and its changes over time with COVID-19 risk in older adults with overweight/obesity and metabolic syndrome: a longitudinal evaluation in the PREDIMED-Plus cohort.",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "PREDIMED",
+        "obesidad",
+        "envejecimiento",
+        "síndrome metabólico"
+      ]
     },
     {
       "title": "Plasma metabolite profiles associated with the World Cancer Research Fund/American Institute for Cancer Research lifestyle score and future risk of cardiovascular disease and type 2 diabetes.",
@@ -982,7 +1319,12 @@
       ],
       "originalTitle": "Plasma metabolite profiles associated with the World Cancer Research Fund/American Institute for Cancer Research lifestyle score and future risk of cardiovascular disease and type 2 diabetes.",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "metabolitos",
+        "cardiovascular",
+        "diabetes"
+      ]
     },
     {
       "title": "Two-Year Changes in Physical Activity and Concurrent Changes in Cognitive Function in a Cohort of Adults with Metabolic Syndrome.",
@@ -1001,7 +1343,11 @@
       ],
       "originalTitle": "Two-Year Changes in Physical Activity and Concurrent Changes in Cognitive Function in a Cohort of Adults with Metabolic Syndrome.",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "síndrome metabólico",
+        "actividad física"
+      ]
     },
     {
       "title": "Gut microbiota in nonalcoholic fatty liver disease: a PREDIMED-Plus trial sub analysis.",
@@ -1020,7 +1366,11 @@
       ],
       "originalTitle": "Gut microbiota in nonalcoholic fatty liver disease: a PREDIMED-Plus trial sub analysis.",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "PREDIMED",
+        "microbiota"
+      ]
     },
     {
       "title": "Estimated Phytate Intake Is Associated with Bone Mineral Density in Mediterranean Postmenopausal Women.",
@@ -1039,7 +1389,11 @@
       ],
       "originalTitle": "Estimated Phytate Intake Is Associated with Bone Mineral Density in Mediterranean Postmenopausal Women.",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "mujeres"
+      ]
     },
     {
       "title": "Plasma levels of neurology-related proteins are associated with cognitive performance in an older population with overweight/obesity and metabolic syndrome.",
@@ -1058,7 +1412,11 @@
       ],
       "originalTitle": "Plasma levels of neurology-related proteins are associated with cognitive performance in an older population with overweight/obesity and metabolic syndrome.",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "obesidad",
+        "síndrome metabólico"
+      ]
     },
     {
       "title": "Impact of COVID-19 pandemic on the PREDIMED-Plus randomized clinical trial: Effects on the interventions, participants follow-up, and adiposity.",
@@ -1077,7 +1435,11 @@
       ],
       "originalTitle": "Impact of COVID-19 pandemic on the PREDIMED-Plus randomized clinical trial: Effects on the interventions, participants follow-up, and adiposity.",
       "year": "2022",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "PREDIMED"
+      ]
     },
     {
       "title": "Circulating Amino Acids and Risk of Peripheral Artery Disease in the PREDIMED Trial.",
@@ -1096,7 +1458,10 @@
       ],
       "originalTitle": "Circulating Amino Acids and Risk of Peripheral Artery Disease in the PREDIMED Trial.",
       "year": "2022",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "PREDIMED"
+      ]
     },
     {
       "title": "Cross-sectional and longitudinal assessment of the association between DDR1 variants and processing speed in patients with early psychosis and healthy controls.",
@@ -1115,7 +1480,8 @@
       ],
       "originalTitle": "Cross-sectional and longitudinal assessment of the association between DDR1 variants and processing speed in patients with early psychosis and healthy controls.",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Loss of Visceral Fat is Associated with a Reduction in Inflammatory Status in Patients with Metabolic Syndrome.",
@@ -1134,7 +1500,12 @@
       ],
       "originalTitle": "Loss of Visceral Fat is Associated with a Reduction in Inflammatory Status in Patients with Metabolic Syndrome.",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "síndrome metabólico",
+        "inflamación"
+      ]
     },
     {
       "title": "Correction: Nut consumption is associated with a shift of the NMR lipoprotein subfraction profile to a less atherogenic pattern among older individuals at high CVD risk.",
@@ -1153,7 +1524,11 @@
       ],
       "originalTitle": "Correction: Nut consumption is associated with a shift of the NMR lipoprotein subfraction profile to a less atherogenic pattern among older individuals at high CVD risk.",
       "year": "2022",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "cardiovascular",
+        "diabetes"
+      ]
     },
     {
       "title": "Plasma Metabolite Profiles Associated with the Amount and Source of Meat and Fish Consumption and the Risk of Type 2 Diabetes.",
@@ -1172,7 +1547,12 @@
       ],
       "originalTitle": "Plasma Metabolite Profiles Associated with the Amount and Source of Meat and Fish Consumption and the Risk of Type 2 Diabetes.",
       "year": "2022",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "metabolitos",
+        "diabetes"
+      ]
     },
     {
       "title": "Morbid liver manifestations are intrinsically bound to metabolic syndrome and nutrient intake based on a machine-learning cluster analysis.",
@@ -1191,7 +1571,12 @@
       ],
       "originalTitle": "Morbid liver manifestations are intrinsically bound to metabolic syndrome and nutrient intake based on a machine-learning cluster analysis.",
       "year": "2022",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "machine learning",
+        "nutrición",
+        "síndrome metabólico"
+      ]
     },
     {
       "title": "Nut consumption is associated with a shift of the NMR lipoprotein subfraction profile to a less atherogenic pattern among older individuals at high CVD risk.",
@@ -1210,7 +1595,11 @@
       ],
       "originalTitle": "Nut consumption is associated with a shift of the NMR lipoprotein subfraction profile to a less atherogenic pattern among older individuals at high CVD risk.",
       "year": "2022",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "cardiovascular",
+        "diabetes"
+      ]
     },
     {
       "title": "One-year longitudinal association between changes in dietary choline or betaine intake and cardiometabolic variables in the PREvención con DIeta MEDiterránea-Plus (PREDIMED-Plus) trial.",
@@ -1229,7 +1618,13 @@
       ],
       "originalTitle": "One-year longitudinal association between changes in dietary choline or betaine intake and cardiometabolic variables in the PREvención con DIeta MEDiterránea-Plus (PREDIMED-Plus) trial.",
       "year": "2022",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "PREDIMED",
+        "dieta mediterránea",
+        "cardiovascular"
+      ]
     },
     {
       "title": "Longitudinal association of dietary carbohydrate quality with visceral fat deposition and other adiposity indicators.",
@@ -1248,7 +1643,10 @@
       ],
       "originalTitle": "Longitudinal association of dietary carbohydrate quality with visceral fat deposition and other adiposity indicators.",
       "year": "2022",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "Vitamin K dietary intake is associated with cognitive function in an older adult Mediterranean population.",
@@ -1267,7 +1665,11 @@
       ],
       "originalTitle": "Vitamin K dietary intake is associated with cognitive function in an older adult Mediterranean population.",
       "year": "2022",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "envejecimiento"
+      ]
     },
     {
       "title": "Total dairy consumption in relation to overweight and obesity in children and adolescents: A systematic review and meta-analysis.",
@@ -1286,7 +1688,10 @@
       ],
       "originalTitle": "Total dairy consumption in relation to overweight and obesity in children and adolescents: A systematic review and meta-analysis.",
       "year": "2022",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "obesidad"
+      ]
     },
     {
       "title": "Factors associated with successful dietary changes in an energy-reduced Mediterranean diet intervention: a longitudinal analysis in the PREDIMED-Plus trial.",
@@ -1305,7 +1710,12 @@
       ],
       "originalTitle": "Factors associated with successful dietary changes in an energy-reduced Mediterranean diet intervention: a longitudinal analysis in the PREDIMED-Plus trial.",
       "year": "2022",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "PREDIMED",
+        "dieta mediterránea"
+      ]
     },
     {
       "title": "Inflammatory potential of diet and bone mineral density in a senior Mediterranean population: a cross-sectional analysis of PREDIMED-Plus study.",
@@ -1324,7 +1734,12 @@
       ],
       "originalTitle": "Inflammatory potential of diet and bone mineral density in a senior Mediterranean population: a cross-sectional analysis of PREDIMED-Plus study.",
       "year": "2022",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "PREDIMED",
+        "inflamación"
+      ]
     },
     {
       "title": "Tricarboxylic acid cycle related-metabolites and risk of atrial fibrillation and heart failure.",
@@ -1343,7 +1758,11 @@
       ],
       "originalTitle": "Tricarboxylic acid cycle related-metabolites and risk of atrial fibrillation and heart failure.",
       "year": "2021",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "metabolitos",
+        "cardiovascular"
+      ]
     },
     {
       "title": "Interplay between cognition and weight reduction in individuals following a Mediterranean Diet: Three-year follow-up of the PREDIMED-Plus trial.",
@@ -1362,7 +1781,12 @@
       ],
       "originalTitle": "Interplay between cognition and weight reduction in individuals following a Mediterranean Diet: Three-year follow-up of the PREDIMED-Plus trial.",
       "year": "2021",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "PREDIMED",
+        "dieta mediterránea"
+      ]
     },
     {
       "title": "Pro-vegetarian food patterns and cardiometabolic risk in the PREDIMED-Plus study: a cross-sectional baseline analysis.",
@@ -1381,7 +1805,12 @@
       ],
       "originalTitle": "Pro-vegetarian food patterns and cardiometabolic risk in the PREDIMED-Plus study: a cross-sectional baseline analysis.",
       "year": "2022",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "PREDIMED",
+        "cardiovascular"
+      ]
     },
     {
       "title": "Effects of the Mediterranean Diet or Nut Consumption on Gut Microbiota Composition and Fecal Metabolites and their Relationship with Cardiometabolic Risk Factors.",
@@ -1400,7 +1829,14 @@
       ],
       "originalTitle": "Effects of the Mediterranean Diet or Nut Consumption on Gut Microbiota Composition and Fecal Metabolites and their Relationship with Cardiometabolic Risk Factors.",
       "year": "2021",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "microbiota",
+        "metabolitos",
+        "cardiovascular"
+      ]
     },
     {
       "title": "Changes in Circulating Metabolites During Weight Loss are Associated with Adiposity Improvement, and Body Weight and Adiposity Regain During Weight Loss Maintenance: The SATIN Study.",
@@ -1419,7 +1855,11 @@
       ],
       "originalTitle": "Changes in Circulating Metabolites During Weight Loss are Associated with Adiposity Improvement, and Body Weight and Adiposity Regain During Weight Loss Maintenance: The SATIN Study.",
       "year": "2021",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "metabolitos"
+      ]
     },
     {
       "title": "Effects of Mediterranean Diet on plasma metabolites and their relationship with insulin resistance and gut microbiota composition in a crossover randomized clinical trial.",
@@ -1438,7 +1878,13 @@
       ],
       "originalTitle": "Effects of Mediterranean Diet on plasma metabolites and their relationship with insulin resistance and gut microbiota composition in a crossover randomized clinical trial.",
       "year": "2021",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "microbiota",
+        "metabolitos"
+      ]
     },
     {
       "title": "Circulating Metabolites Associated with Body Fat and Lean Mass in Adults with Overweight/Obesity.",
@@ -1457,7 +1903,11 @@
       ],
       "originalTitle": "Circulating Metabolites Associated with Body Fat and Lean Mass in Adults with Overweight/Obesity.",
       "year": "2021",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "obesidad",
+        "metabolitos"
+      ]
     },
     {
       "title": "Circulating Metabolites Associated with Postprandial Satiety in Overweight/Obese Participants: The SATIN Study.",
@@ -1476,7 +1926,11 @@
       ],
       "originalTitle": "Circulating Metabolites Associated with Postprandial Satiety in Overweight/Obese Participants: The SATIN Study.",
       "year": "2021",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "obesidad",
+        "metabolitos"
+      ]
     },
     {
       "title": "U-Shaped Association between Dietary Acid Load and Risk of Osteoporotic Fractures in 2 Populations at High Cardiovascular Risk.",
@@ -1495,7 +1949,11 @@
       ],
       "originalTitle": "U-Shaped Association between Dietary Acid Load and Risk of Osteoporotic Fractures in 2 Populations at High Cardiovascular Risk.",
       "year": "2021",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "cardiovascular"
+      ]
     },
     {
       "title": "Adherence to the Mediterranean Lifestyle and Desired Body Weight Loss in a Mediterranean Adult Population with Overweight: A PREDIMED-Plus Study.",
@@ -1514,7 +1972,11 @@
       ],
       "originalTitle": "Adherence to the Mediterranean Lifestyle and Desired Body Weight Loss in a Mediterranean Adult Population with Overweight: A PREDIMED-Plus Study.",
       "year": "2020",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "PREDIMED",
+        "obesidad"
+      ]
     },
     {
       "title": "Leisure-Time Physical Activity, Sedentary Behaviour and Diet Quality are Associated with Metabolic Syndrome Severity: The PREDIMED-Plus Study.",
@@ -1533,7 +1995,13 @@
       ],
       "originalTitle": "Leisure-Time Physical Activity, Sedentary Behaviour and Diet Quality are Associated with Metabolic Syndrome Severity: The PREDIMED-Plus Study.",
       "year": "2020",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "PREDIMED",
+        "síndrome metabólico",
+        "actividad física"
+      ]
     },
     {
       "title": "Is reduction in appetite beneficial for body weight management in the context of overweight and obesity? Yes, according to the SATIN (Satiety Innovation) study.",
@@ -1552,7 +2020,11 @@
       ],
       "originalTitle": "Is reduction in appetite beneficial for body weight management in the context of overweight and obesity? Yes, according to the SATIN (Satiety Innovation) study.",
       "year": "2019",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "obesidad"
+      ]
     },
     {
       "title": "Impact of Nutrition on Telomere Health: Systematic Review of Observational Cohort Studies and Randomized Clinical Trials.",
@@ -1571,7 +2043,10 @@
       ],
       "originalTitle": "Impact of Nutrition on Telomere Health: Systematic Review of Observational Cohort Studies and Randomized Clinical Trials.",
       "year": "2020",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "Plasma metabolites associated with homeostatic model assessment of insulin resistance: metabolite-model design and external validation.",
@@ -1590,7 +2065,10 @@
       ],
       "originalTitle": "Plasma metabolites associated with homeostatic model assessment of insulin resistance: metabolite-model design and external validation.",
       "year": "2019",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "metabolitos"
+      ]
     },
     {
       "title": "Cross-sectional association between non-soy legume consumption, serum uric acid and hyperuricemia: the PREDIMED-Plus study.",
@@ -1609,7 +2087,11 @@
       ],
       "originalTitle": "Cross-sectional association between non-soy legume consumption, serum uric acid and hyperuricemia: the PREDIMED-Plus study.",
       "year": "2020",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "PREDIMED"
+      ]
     },
     {
       "title": "Predictors of successful weight loss with relative maintenance of fat-free mass in individuals with overweight and obesity on an 8-week low-energy diet.",
@@ -1628,7 +2110,11 @@
       ],
       "originalTitle": "Predictors of successful weight loss with relative maintenance of fat-free mass in individuals with overweight and obesity on an 8-week low-energy diet.",
       "year": "2019",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "obesidad"
+      ]
     },
     {
       "title": "Pistachio consumption modulates DNA oxidation and genes related to telomere maintenance: a crossover randomized clinical trial.",
@@ -1647,7 +2133,10 @@
       ],
       "originalTitle": "Pistachio consumption modulates DNA oxidation and genes related to telomere maintenance: a crossover randomized clinical trial.",
       "year": "2019",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "Circulating metabolites associated with objectively measured sleep duration and sleep variability in overweight/obese participants: a metabolomics approach within the SATIN study.",
@@ -1666,7 +2155,13 @@
       ],
       "originalTitle": "Circulating metabolites associated with objectively measured sleep duration and sleep variability in overweight/obese participants: a metabolomics approach within the SATIN study.",
       "year": "2019",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "metabolómica",
+        "obesidad",
+        "metabolitos",
+        "ómicas"
+      ]
     },
     {
       "title": "Cohort Profile: Design and methods of the PREDIMED-Plus randomized trial.",
@@ -1685,7 +2180,10 @@
       ],
       "originalTitle": "Cohort Profile: Design and methods of the PREDIMED-Plus randomized trial.",
       "year": "2019",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "PREDIMED"
+      ]
     },
     {
       "title": "Effect of a Lifestyle Intervention Program With Energy-Restricted Mediterranean Diet and Exercise on Weight Loss and Cardiovascular Risk Factors: One-Year Results of the PREDIMED-Plus Trial.",
@@ -1704,7 +2202,15 @@
       ],
       "originalTitle": "Effect of a Lifestyle Intervention Program With Energy-Restricted Mediterranean Diet and Exercise on Weight Loss and Cardiovascular Risk Factors: One-Year Results of the PREDIMED-Plus Trial.",
       "year": "2019",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "PREDIMED",
+        "dieta mediterránea",
+        "cardiovascular",
+        "diabetes",
+        "actividad física"
+      ]
     },
     {
       "title": "Higher dietary glycemic index and glycemic load values increase the risk of osteoporotic fracture in the PREvención con DIeta MEDiterránea (PREDIMED)-Reus trial.",
@@ -1723,7 +2229,12 @@
       ],
       "originalTitle": "Higher dietary glycemic index and glycemic load values increase the risk of osteoporotic fracture in the PREvención con DIeta MEDiterránea (PREDIMED)-Reus trial.",
       "year": "2018",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "PREDIMED",
+        "dieta mediterránea"
+      ]
     },
     {
       "title": "Mediterranean Diet and Cardiovascular Disease Prevention: What Do We Know?",
@@ -1742,7 +2253,12 @@
       ],
       "originalTitle": "Mediterranean Diet and Cardiovascular Disease Prevention: What Do We Know?",
       "year": "2018",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "cardiovascular"
+      ]
     },
     {
       "title": "Dairy products intake and the risk of incident cataracts surgery in an elderly Mediterranean population: results from the PREDIMED study.",
@@ -1761,7 +2277,11 @@
       ],
       "originalTitle": "Dairy products intake and the risk of incident cataracts surgery in an elderly Mediterranean population: results from the PREDIMED study.",
       "year": "2019",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "PREDIMED"
+      ]
     },
     {
       "title": "Association of Dietary Vitamin K1 Intake With the Incidence of Cataract Surgery in an Adult Mediterranean Population: A Secondary Analysis of a Randomized Clinical Trial.",
@@ -1780,7 +2300,10 @@
       ],
       "originalTitle": "Association of Dietary Vitamin K1 Intake With the Incidence of Cataract Surgery in an Adult Mediterranean Population: A Secondary Analysis of a Randomized Clinical Trial.",
       "year": "2017",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "Extra virgin olive oil consumption reduces the risk of osteoporotic fractures in the PREDIMED trial.",
@@ -1799,7 +2322,11 @@
       ],
       "originalTitle": "Extra virgin olive oil consumption reduces the risk of osteoporotic fractures in the PREDIMED trial.",
       "year": "2018",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "PREDIMED"
+      ]
     }
   ],
   "noticias": [
@@ -1811,7 +2338,8 @@
       "links": [],
       "originalTitle": "Weltweite Studie zu ungesunder Ernährung: Viele essen zu wenig Obst",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Diese Ernährungsgewohnheit ist das größte Gesundheitsrisiko",
@@ -1821,7 +2349,8 @@
       "links": [],
       "originalTitle": "Diese Ernährungsgewohnheit ist das größte Gesundheitsrisiko",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "A study suggests that a lack of fruit may be linked to premature death and a shorter healthy lifespan than excessive salt intake. - GIGAZINE",
@@ -1831,7 +2360,10 @@
       "links": [],
       "originalTitle": "A study suggests that a lack of fruit may be linked to premature death and a shorter healthy lifespan than excessive salt intake. - GIGAZINE",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "Vjerovali ili ne, skoro niko na svijetu ne jede dovoljno voća",
@@ -1841,7 +2373,8 @@
       "links": [],
       "originalTitle": "Vjerovali ili ne, skoro niko na svijetu ne jede dovoljno voća",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Kaum ein Erwachsener isst so viel Obst wie für die Gesundheit ideal",
@@ -1851,7 +2384,8 @@
       "links": [],
       "originalTitle": "Kaum ein Erwachsener isst so viel Obst wie für die Gesundheit ideal",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "La alimentación deficiente estuvo relacionada con casi el 15 % de las muertes a nivel mundial en 2023",
@@ -1861,7 +2395,10 @@
       "links": [],
       "originalTitle": "La alimentación deficiente estuvo relacionada con casi el 15 % de las muertes a nivel mundial en 2023",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "There's One Thing Almost All of Us Should Be Eating More Of, Massive Global Health Study Reveals",
@@ -1871,7 +2408,8 @@
       "links": [],
       "originalTitle": "There's One Thing Almost All of Us Should Be Eating More Of, Massive Global Health Study Reveals",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Под 1% от хората по света ядат достатъчно плодове",
@@ -1881,7 +2419,8 @@
       "links": [],
       "originalTitle": "Под 1% от хората по света ядат достатъчно плодове",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "По-малко от 1% от възрастните по света ядат поне 345 грама плодове дневно",
@@ -1891,7 +2430,8 @@
       "links": [],
       "originalTitle": "По-малко от 1% от възрастните по света ядат поне 345 грама плодове дневно",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Под 1% от хората по света ядат достатъчно плодове",
@@ -1901,7 +2441,8 @@
       "links": [],
       "originalTitle": "Под 1% от хората по света ядат достатъчно плодове",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Verovali ili ne, skoro niko na svetu ne jede dovoljno voća",
@@ -1911,7 +2452,8 @@
       "links": [],
       "originalTitle": "Verovali ili ne, skoro niko na svetu ne jede dovoljno voća",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Jedemo ga premalo, a trebalo bi nam biti svakodnevno na tanjuru",
@@ -1921,7 +2463,8 @@
       "links": [],
       "originalTitle": "Jedemo ga premalo, a trebalo bi nam biti svakodnevno na tanjuru",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Las bebidas energéticas elevan la tensión arterial de niños y adolescentes incluso con dosis moderadas, según un estudio - Noticias Jóvenes",
@@ -1931,7 +2474,8 @@
       "links": [],
       "originalTitle": "Las bebidas energéticas elevan la tensión arterial de niños y adolescentes incluso con dosis moderadas, según un estudio - Noticias Jóvenes",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Nueve meses de la ley de bebidas energéticas de Galicia: «El cambio regulatorio apenas ha afectado a las ventas» - La Voz de Galicia",
@@ -1941,7 +2485,8 @@
       "links": [],
       "originalTitle": "Nueve meses de la ley de bebidas energéticas de Galicia: «El cambio regulatorio apenas ha afectado a las ventas» - La Voz de Galicia",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Jesús F. García-Gavilán, experto en Nutrición y Metabolismo: «La cantidad de bebida energética recomendada para un adolescente es cero»",
@@ -1951,7 +2496,10 @@
       "links": [],
       "originalTitle": "Jesús F. García-Gavilán, experto en Nutrición y Metabolismo: «La cantidad de bebida energética recomendada para un adolescente es cero»",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "261204_Jesús_cafeina",
@@ -1961,7 +2509,8 @@
       "links": [],
       "originalTitle": "261204_Jesús_cafeina",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Una sola bebida energética o con cafeína puede aumentar la tensión arterial en menores durante horas, según una revisión",
@@ -1971,7 +2520,8 @@
       "links": [],
       "originalTitle": "Una sola bebida energética o con cafeína puede aumentar la tensión arterial en menores durante horas, según una revisión",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Una sola bebida energética o con cafeína puede aumentar la tensión arterial en menores - Science Media Centre España",
@@ -1981,7 +2531,8 @@
       "links": [],
       "originalTitle": "Una sola bebida energética o con cafeína puede aumentar la tensión arterial en menores - Science Media Centre España",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "El riesgo de sustituir los lácteos por alternativas vegetales: pueden reducir hasta un 28% la ingesta de este nutriente esencial",
@@ -1991,7 +2542,8 @@
       "links": [],
       "originalTitle": "El riesgo de sustituir los lácteos por alternativas vegetales: pueden reducir hasta un 28% la ingesta de este nutriente esencial",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Un estudio calcula que reemplazar los lácteos por alternativas de origen vegetal reduce la ingesta de yodo - Science Media Centre España",
@@ -2001,7 +2553,8 @@
       "links": [],
       "originalTitle": "Un estudio calcula que reemplazar los lácteos por alternativas de origen vegetal reduce la ingesta de yodo - Science Media Centre España",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Un estudio de Reino Unido calcula que reemplazar los lácteos por alternativas de origen vegetal puede reducir hasta un 28 % la ingesta de yodo",
@@ -2011,7 +2564,8 @@
       "links": [],
       "originalTitle": "Un estudio de Reino Unido calcula que reemplazar los lácteos por alternativas de origen vegetal puede reducir hasta un 28 % la ingesta de yodo",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio",
@@ -2021,7 +2575,8 @@
       "links": [],
       "originalTitle": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Substituír o leite por bebidas vexetais podería reducir o consumo de nutrientes esenciais, segundo un estudo",
@@ -2031,7 +2586,8 @@
       "links": [],
       "originalTitle": "Substituír o leite por bebidas vexetais podería reducir o consumo de nutrientes esenciais, segundo un estudo",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio",
@@ -2041,7 +2597,8 @@
       "links": [],
       "originalTitle": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio",
@@ -2051,7 +2608,8 @@
       "links": [],
       "originalTitle": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio",
@@ -2061,7 +2619,8 @@
       "links": [],
       "originalTitle": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio",
@@ -2071,7 +2630,8 @@
       "links": [],
       "originalTitle": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio",
@@ -2081,7 +2641,8 @@
       "links": [],
       "originalTitle": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio",
@@ -2091,7 +2652,8 @@
       "links": [],
       "originalTitle": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio",
@@ -2101,7 +2663,8 @@
       "links": [],
       "originalTitle": "Sustituir la leche por bebidas vegetales podría reducir el consumo de nutrientes esenciales, según un estudio",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Un estudio relaciona el consumo de ultraprocesados con cambios en el metabolismo de los niños - Redacción Médica",
@@ -2111,7 +2674,8 @@
       "links": [],
       "originalTitle": "Un estudio relaciona el consumo de ultraprocesados con cambios en el metabolismo de los niños - Redacción Médica",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "El consum d’aliments ultraprocessats s’associa a diferències en el metabolisme dels infants",
@@ -2121,7 +2685,8 @@
       "links": [],
       "originalTitle": "El consum d’aliments ultraprocessats s’associa a diferències en el metabolisme dels infants",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Relacionen el consum d’ultraprocessats amb canvis en el metabolisme dels infants",
@@ -2131,7 +2696,8 @@
       "links": [],
       "originalTitle": "Relacionen el consum d’ultraprocessats amb canvis en el metabolisme dels infants",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Relacionan el consumo de ultraprocesados con cambios en el metabolismo de los niños - Diari digital de la URV",
@@ -2141,7 +2707,8 @@
       "links": [],
       "originalTitle": "Relacionan el consumo de ultraprocesados con cambios en el metabolismo de los niños - Diari digital de la URV",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Un análisis afirma que las bolsitas de comida para bebés con boquilla se parecen más a bebidas azucaradas o batidos que a alimentos nutritivos",
@@ -2151,7 +2718,10 @@
       "links": [],
       "originalTitle": "Un análisis afirma que las bolsitas de comida para bebés con boquilla se parecen más a bebidas azucaradas o batidos que a alimentos nutritivos",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "Los sobres de comida para bebés con boquilla tienen demasiada azúcar y pocos nutrientes, según un estudio",
@@ -2161,7 +2731,8 @@
       "links": [],
       "originalTitle": "Los sobres de comida para bebés con boquilla tienen demasiada azúcar y pocos nutrientes, según un estudio",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Sóbrelos de comida para bebés con embocadura teñen demasiada azucre e poucos nutrientes, segundo un estudo",
@@ -2171,7 +2742,8 @@
       "links": [],
       "originalTitle": "Sóbrelos de comida para bebés con embocadura teñen demasiada azucre e poucos nutrientes, segundo un estudo",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "¿Son realmente saludables las bolsitas de comida para bebés? Un estudio las analiza y expertos españoles opinan",
@@ -2181,7 +2753,10 @@
       "links": [],
       "originalTitle": "¿Son realmente saludables las bolsitas de comida para bebés? Un estudio las analiza y expertos españoles opinan",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "Una prueba de sangre detecta riesgo de mortalidad por diabetes e insulina",
@@ -2191,7 +2766,11 @@
       "links": [],
       "originalTitle": "Una prueba de sangre detecta riesgo de mortalidad por diabetes e insulina",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "diabetes",
+        "mortalidad"
+      ]
     },
     {
       "title": "Hallan una huella bioquímica que identifica mayor riesgo de mortalidad en diabetes y resistencia a insulina",
@@ -2201,7 +2780,11 @@
       "links": [],
       "originalTitle": "Hallan una huella bioquímica que identifica mayor riesgo de mortalidad en diabetes y resistencia a insulina",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "diabetes",
+        "mortalidad"
+      ]
     },
     {
       "title": "Identifican a las personas con diabetes y resistencia a la insulina con mayor riesgo de mortalidad",
@@ -2211,7 +2794,11 @@
       "links": [],
       "originalTitle": "Identifican a las personas con diabetes y resistencia a la insulina con mayor riesgo de mortalidad",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "diabetes",
+        "mortalidad"
+      ]
     },
     {
       "title": "Una huella bioquímica identifica a las personas con diabetes y resistencia a la insulina con mayor riesgo de mortalidad",
@@ -2221,7 +2808,11 @@
       "links": [],
       "originalTitle": "Una huella bioquímica identifica a las personas con diabetes y resistencia a la insulina con mayor riesgo de mortalidad",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "diabetes",
+        "mortalidad"
+      ]
     },
     {
       "title": "Una petjada bioquímica identifica les persones amb diabetis i resistència a la insulina amb més risc de mortalitat",
@@ -2231,7 +2822,10 @@
       "links": [],
       "originalTitle": "Una petjada bioquímica identifica les persones amb diabetis i resistència a la insulina amb més risc de mortalitat",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "diabetes"
+      ]
     },
     {
       "title": "Una huella bioquímica identifica a las personas con diabetes y resistencia a la insulina con mayor riesgo de mortalidad",
@@ -2241,7 +2835,11 @@
       "links": [],
       "originalTitle": "Una huella bioquímica identifica a las personas con diabetes y resistencia a la insulina con mayor riesgo de mortalidad",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "diabetes",
+        "mortalidad"
+      ]
     },
     {
       "title": "Una petjada bioquímica identifica les persones amb diabetis i resistència a la insulina amb més risc de mortalitat",
@@ -2251,7 +2849,10 @@
       "links": [],
       "originalTitle": "Una petjada bioquímica identifica les persones amb diabetis i resistència a la insulina amb més risc de mortalitat",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "diabetes"
+      ]
     },
     {
       "title": "Una huella bioquímica identifica a las personas con diabetes y resistencia a la insulina con mayor riesgo de mortalidad",
@@ -2261,7 +2862,11 @@
       "links": [],
       "originalTitle": "Una huella bioquímica identifica a las personas con diabetes y resistencia a la insulina con mayor riesgo de mortalidad",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "diabetes",
+        "mortalidad"
+      ]
     },
     {
       "title": "La microbiota intestinal puede explicar parte de la relación entre dieta y depresión",
@@ -2271,7 +2876,11 @@
       "links": [],
       "originalTitle": "La microbiota intestinal puede explicar parte de la relación entre dieta y depresión",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "microbiota"
+      ]
     },
     {
       "title": "Un estudi identifica el paper de la microbiota en la relació entre dieta i depressió",
@@ -2281,7 +2890,11 @@
       "links": [],
       "originalTitle": "Un estudi identifica el paper de la microbiota en la relació entre dieta i depressió",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "microbiota"
+      ]
     },
     {
       "title": "La microbiota intestinal puede explicar parte de la relación entre dieta y depresión",
@@ -2291,7 +2904,11 @@
       "links": [],
       "originalTitle": "La microbiota intestinal puede explicar parte de la relación entre dieta y depresión",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "microbiota"
+      ]
     },
     {
       "title": "La microbiota intestinal pot explicar part de la relació entre dieta i depressió",
@@ -2301,7 +2918,11 @@
       "links": [],
       "originalTitle": "La microbiota intestinal pot explicar part de la relació entre dieta i depressió",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "microbiota"
+      ]
     },
     {
       "title": "La microbiota intestinal puede actuar como mediador entre la dieta y la depresión - Expansión",
@@ -2311,7 +2932,11 @@
       "links": [],
       "originalTitle": "La microbiota intestinal puede actuar como mediador entre la dieta y la depresión - Expansión",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "microbiota"
+      ]
     },
     {
       "title": "Cómo la microbiota intestinal explica el vínculo entre dieta y depresión - Modernet Digital",
@@ -2321,7 +2946,11 @@
       "links": [],
       "originalTitle": "Cómo la microbiota intestinal explica el vínculo entre dieta y depresión - Modernet Digital",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "microbiota"
+      ]
     },
     {
       "title": "Alimentación y salud mental: cómo la microbiota intestinal podría ser clave contra la depresión",
@@ -2331,7 +2960,11 @@
       "links": [],
       "originalTitle": "Alimentación y salud mental: cómo la microbiota intestinal podría ser clave contra la depresión",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "microbiota"
+      ]
     },
     {
       "title": "Un estudio español revela que la microbiota intestinal media la relación entre dieta y depresión",
@@ -2341,7 +2974,11 @@
       "links": [],
       "originalTitle": "Un estudio español revela que la microbiota intestinal media la relación entre dieta y depresión",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "microbiota"
+      ]
     },
     {
       "title": "Una nueva investigación revela la dieta ideal para fortalecer los huesos durante la pérdida de peso - Infobae",
@@ -2351,7 +2988,10 @@
       "links": [],
       "originalTitle": "Una nueva investigación revela la dieta ideal para fortalecer los huesos durante la pérdida de peso - Infobae",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "El Gobierno prohibirá bebidas energéticas a menores de 16 años - Science Media Centre España",
@@ -2361,7 +3001,8 @@
       "links": [],
       "originalTitle": "El Gobierno prohibirá bebidas energéticas a menores de 16 años - Science Media Centre España",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Consumo prohibirá la venta de bebidas energéticas a menores de 16 años y hasta los 18 las que tienen más cafeína - EL PAÍS",
@@ -2371,7 +3012,8 @@
       "links": [],
       "originalTitle": "Consumo prohibirá la venta de bebidas energéticas a menores de 16 años y hasta los 18 las que tienen más cafeína - EL PAÍS",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Consumo prohibirá la venta de bebidas energéticas a menores de 16 años - El Mundo",
@@ -2381,7 +3023,8 @@
       "links": [],
       "originalTitle": "Consumo prohibirá la venta de bebidas energéticas a menores de 16 años - El Mundo",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "El ministro de Consumo anuncia que se prohibirá la venta de bebidas energéticas a los menores de 16 años en toda España",
@@ -2391,7 +3034,8 @@
       "links": [],
       "originalTitle": "El ministro de Consumo anuncia que se prohibirá la venta de bebidas energéticas a los menores de 16 años en toda España",
       "year": "2026",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "La obesidad sarcopénica acelera el deterioro cognitivo en personas mayores",
@@ -2401,7 +3045,10 @@
       "links": [],
       "originalTitle": "La obesidad sarcopénica acelera el deterioro cognitivo en personas mayores",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "obesidad"
+      ]
     },
     {
       "title": "La obesidad sarcopénica acelera el deterioro cognitivo en personas mayores",
@@ -2411,7 +3058,10 @@
       "links": [],
       "originalTitle": "La obesidad sarcopénica acelera el deterioro cognitivo en personas mayores",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "obesidad"
+      ]
     },
     {
       "title": "L’obesitat sarcopènica accelera el deteriorament cognitiu en persones grans",
@@ -2421,7 +3071,10 @@
       "links": [],
       "originalTitle": "L’obesitat sarcopènica accelera el deteriorament cognitiu en persones grans",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "obesidad"
+      ]
     },
     {
       "title": "L’obesitat sarcopènica accelera el deteriorament cognitiu en persones grans",
@@ -2431,7 +3084,10 @@
       "links": [],
       "originalTitle": "L’obesitat sarcopènica accelera el deteriorament cognitiu en persones grans",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "obesidad"
+      ]
     },
     {
       "title": "La obesidad sarcopénica acelera el deterioro cognitivo en personas mayores",
@@ -2441,7 +3097,10 @@
       "links": [],
       "originalTitle": "La obesidad sarcopénica acelera el deterioro cognitivo en personas mayores",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "obesidad"
+      ]
     },
     {
       "title": "Dieta de Salud Planetaria: comer mejor para vivir más y contaminar menos - Consumer Eroski",
@@ -2451,7 +3110,10 @@
       "links": [],
       "originalTitle": "Dieta de Salud Planetaria: comer mejor para vivir más y contaminar menos - Consumer Eroski",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "Cuál es la dieta recomendada por expertos para perder peso sin debilitar los huesos - Infobae",
@@ -2461,7 +3123,10 @@
       "links": [],
       "originalTitle": "Cuál es la dieta recomendada por expertos para perder peso sin debilitar los huesos - Infobae",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "Un estudio masivo refuerza la relación entre seguir una dieta respetuosa con el planeta y una menor mortalidad",
@@ -2471,7 +3136,11 @@
       "links": [],
       "originalTitle": "Un estudio masivo refuerza la relación entre seguir una dieta respetuosa con el planeta y una menor mortalidad",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "mortalidad"
+      ]
     },
     {
       "title": "La dieta mediterránea hipocalórica y el ejercicio reducen el deterioro óseo en mujeres mayores de 55 años",
@@ -2481,7 +3150,13 @@
       "links": [],
       "originalTitle": "La dieta mediterránea hipocalórica y el ejercicio reducen el deterioro óseo en mujeres mayores de 55 años",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "mujeres",
+        "actividad física"
+      ]
     },
     {
       "title": "Combinar dieta mediterránea hipocalórica y ejercicio protege los huesos en mujeres mayores",
@@ -2491,7 +3166,13 @@
       "links": [],
       "originalTitle": "Combinar dieta mediterránea hipocalórica y ejercicio protege los huesos en mujeres mayores",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "mujeres",
+        "actividad física"
+      ]
     },
     {
       "title": "Un estudio de la Universidad de León demuestra que el deporte y la dieta en mujeres mayores protege su salud ósea",
@@ -2501,7 +3182,11 @@
       "links": [],
       "originalTitle": "Un estudio de la Universidad de León demuestra que el deporte y la dieta en mujeres mayores protege su salud ósea",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "mujeres"
+      ]
     },
     {
       "title": "Dos catedráticos de la ULE descubren que combinar dieta mediterránea hipocalórica y ejercicio protege la salud ósea en mujeres mayores",
@@ -2511,7 +3196,13 @@
       "links": [],
       "originalTitle": "Dos catedráticos de la ULE descubren que combinar dieta mediterránea hipocalórica y ejercicio protege la salud ósea en mujeres mayores",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "mujeres",
+        "actividad física"
+      ]
     },
     {
       "title": "Esta es la mejor estrategia para adelgazar y tener una buena salud ósea - 65 y más",
@@ -2521,7 +3212,8 @@
       "links": [],
       "originalTitle": "Esta es la mejor estrategia para adelgazar y tener una buena salud ósea - 65 y más",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "La dieta mediterránea ayuda a reducir los problemas óseos",
@@ -2531,7 +3223,11 @@
       "links": [],
       "originalTitle": "La dieta mediterránea ayuda a reducir los problemas óseos",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea"
+      ]
     },
     {
       "title": "La Dieta Mediterránea baja en calorías y actividad física frenan el deterioro óseo asociado al envejecimiento",
@@ -2541,7 +3237,13 @@
       "links": [],
       "originalTitle": "La Dieta Mediterránea baja en calorías y actividad física frenan el deterioro óseo asociado al envejecimiento",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "envejecimiento",
+        "actividad física"
+      ]
     },
     {
       "title": "Lower-calorie Mediterranean diet and exercise limit bone loss, even during weight loss, study finds",
@@ -2551,7 +3253,12 @@
       "links": [],
       "originalTitle": "Lower-calorie Mediterranean diet and exercise limit bone loss, even during weight loss, study finds",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "actividad física"
+      ]
     },
     {
       "title": "La dieta mediterránea hipocalórica y el ejercicio reducen el deterioro óseo en mujeres mayores de 55 años",
@@ -2561,7 +3268,13 @@
       "links": [],
       "originalTitle": "La dieta mediterránea hipocalórica y el ejercicio reducen el deterioro óseo en mujeres mayores de 55 años",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "mujeres",
+        "actividad física"
+      ]
     },
     {
       "title": "La dieta mediterránea y la actividad física mantienen la salud ósea en adultos mayores",
@@ -2571,7 +3284,12 @@
       "links": [],
       "originalTitle": "La dieta mediterránea y la actividad física mantienen la salud ósea en adultos mayores",
       "year": "2025",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "actividad física"
+      ]
     },
     {
       "title": "Reducir el azúcar en infancia podría prevenir enfermedades crónicas - Vida y Salud",
@@ -2581,7 +3299,8 @@
       "links": [],
       "originalTitle": "Reducir el azúcar en infancia podría prevenir enfermedades crónicas - Vida y Salud",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Evitar el azúcar en primeros dos años protege de la diabetes - DW.com",
@@ -2591,7 +3310,10 @@
       "links": [],
       "originalTitle": "Evitar el azúcar en primeros dos años protege de la diabetes - DW.com",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "diabetes"
+      ]
     },
     {
       "title": "El racionamiento de azúcar en los primeros años de vida reduce el riesgo de enfermedades crónicas en la edad adulta",
@@ -2601,7 +3323,8 @@
       "links": [],
       "originalTitle": "El racionamiento de azúcar en los primeros años de vida reduce el riesgo de enfermedades crónicas en la edad adulta",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Una recerca internacional estudiarà l’impacte del consum de fruita seca en la prevenció de malalties cròniques",
@@ -2611,7 +3334,8 @@
       "links": [],
       "originalTitle": "Una recerca internacional estudiarà l’impacte del consum de fruita seca en la prevenció de malalties cròniques",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Un estudi internacional pretén canviar els sistemes de salut públics i incloure la ingesta de fruita seca en els protocols de prevenció de malalties cròniques i no transmissibles",
@@ -2621,7 +3345,8 @@
       "links": [],
       "originalTitle": "Un estudi internacional pretén canviar els sistemes de salut públics i incloure la ingesta de fruita seca en els protocols de prevenció de malalties cròniques i no transmissibles",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Estudiarán el papel de la dieta en la modulación de proteínas que pueden predecir el deterioro cognitivo",
@@ -2631,7 +3356,10 @@
       "links": [],
       "originalTitle": "Estudiarán el papel de la dieta en la modulación de proteínas que pueden predecir el deterioro cognitivo",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "Estudiaran el paper de la dieta en la modulació de proteïnes que poden predir el deteriorament cognitiu",
@@ -2641,7 +3369,10 @@
       "links": [],
       "originalTitle": "Estudiaran el paper de la dieta en la modulació de proteïnes que poden predir el deteriorament cognitiu",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "Estudiaran el paper de la dieta en la modulació de proteïnes que poden predir el deteriorament cognitiu",
@@ -2651,7 +3382,10 @@
       "links": [],
       "originalTitle": "Estudiaran el paper de la dieta en la modulació de proteïnes que poden predir el deteriorament cognitiu",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "La diabetes tipo 2 puede disminuir un 23% por el consumo de legumbres - Atresmedia",
@@ -2661,7 +3395,10 @@
       "links": [],
       "originalTitle": "La diabetes tipo 2 puede disminuir un 23% por el consumo de legumbres - Atresmedia",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "diabetes"
+      ]
     },
     {
       "title": "Sardinas en lugar de carnes rojas para reducir las patologías cardiovasculares | Andalucía Información. Todas las noticias de Almería - Andalucía Información",
@@ -2671,7 +3408,10 @@
       "links": [],
       "originalTitle": "Sardinas en lugar de carnes rojas para reducir las patologías cardiovasculares | Andalucía Información. Todas las noticias de Almería - Andalucía Información",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "cardiovascular"
+      ]
     },
     {
       "title": "Sustituir el consumo de carne roja por sardinas evita muertes - Science Media Centre España",
@@ -2681,7 +3421,8 @@
       "links": [],
       "originalTitle": "Sustituir el consumo de carne roja por sardinas evita muertes - Science Media Centre España",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Comer más sardinas y menos carne podría evitar hasta 750.000 muertes en el futuro - La Vanguardia",
@@ -2691,7 +3432,8 @@
       "links": [],
       "originalTitle": "Comer más sardinas y menos carne podría evitar hasta 750.000 muertes en el futuro - La Vanguardia",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Reacciones: un estudio calcula que sustituir el consumo de carne roja por sardinas o anchoas evitaría hasta 750.000 muertes en 2050",
@@ -2701,7 +3443,8 @@
       "links": [],
       "originalTitle": "Reacciones: un estudio calcula que sustituir el consumo de carne roja por sardinas o anchoas evitaría hasta 750.000 muertes en 2050",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Sustituir la carne roja por sardinas y boquerones evitaría cientos de miles de muertes en el mundo",
@@ -2711,7 +3454,8 @@
       "links": [],
       "originalTitle": "Sustituir la carne roja por sardinas y boquerones evitaría cientos de miles de muertes en el mundo",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Comer más sardinas y anchoas y menos carne roja podría evitar hasta 750.000 muertes en 2050",
@@ -2721,7 +3465,8 @@
       "links": [],
       "originalTitle": "Comer más sardinas y anchoas y menos carne roja podría evitar hasta 750.000 muertes en 2050",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Comer más pescado como sardinas en lugar de carne roja podría evitar hasta 750.000 muertes prematuras en 2050 - EL PAÍS",
@@ -2731,7 +3476,8 @@
       "links": [],
       "originalTitle": "Comer más pescado como sardinas en lugar de carne roja podría evitar hasta 750.000 muertes prematuras en 2050 - EL PAÍS",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "La microbiota intestinal, clau en els beneficis cardiovasculars derivats de la dieta mediterrània i l’exercici físic",
@@ -2741,7 +3487,12 @@
       "links": [],
       "originalTitle": "La microbiota intestinal, clau en els beneficis cardiovasculars derivats de la dieta mediterrània i l’exercici físic",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "microbiota",
+        "cardiovascular"
+      ]
     },
     {
       "title": "La microbiota intestinal, clau en els beneficis cardiovasculars derivats de la dieta mediterrània i l’exercici físic",
@@ -2751,7 +3502,12 @@
       "links": [],
       "originalTitle": "La microbiota intestinal, clau en els beneficis cardiovasculars derivats de la dieta mediterrània i l’exercici físic",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "microbiota",
+        "cardiovascular"
+      ]
     },
     {
       "title": "La microbiota intestinal, clave en los beneficios cardiovasculares derivados de la dieta mediterránea y el ejercicio físico",
@@ -2761,7 +3517,14 @@
       "links": [],
       "originalTitle": "La microbiota intestinal, clave en los beneficios cardiovasculares derivados de la dieta mediterránea y el ejercicio físico",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "microbiota",
+        "cardiovascular",
+        "actividad física"
+      ]
     },
     {
       "title": "¿Qué dice un nuevo estudio sobre las legumbres y la diabetes tipo 2?",
@@ -2771,7 +3534,10 @@
       "links": [],
       "originalTitle": "¿Qué dice un nuevo estudio sobre las legumbres y la diabetes tipo 2?",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "diabetes"
+      ]
     },
     {
       "title": "Las legumbres reducen el riesgo de sufrir diabetes tipo 2",
@@ -2781,7 +3547,10 @@
       "links": [],
       "originalTitle": "Las legumbres reducen el riesgo de sufrir diabetes tipo 2",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "diabetes"
+      ]
     },
     {
       "title": "El 'superalimento' de las abuelas de España que reduce el azúcar en sangre y ayuda a adelgazar",
@@ -2791,7 +3560,8 @@
       "links": [],
       "originalTitle": "El 'superalimento' de las abuelas de España que reduce el azúcar en sangre y ayuda a adelgazar",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Descubren el proceso mediante el cual las legumbres ayudan a reducir el riesgo de sufrir diabetes tipo 2",
@@ -2801,7 +3571,10 @@
       "links": [],
       "originalTitle": "Descubren el proceso mediante el cual las legumbres ayudan a reducir el riesgo de sufrir diabetes tipo 2",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "diabetes"
+      ]
     },
     {
       "title": "Descobreixen el procés mitjançant el qual els llegums ajuden a reduir el risc de patir diabetis tipus 2",
@@ -2811,7 +3584,10 @@
       "links": [],
       "originalTitle": "Descobreixen el procés mitjançant el qual els llegums ajuden a reduir el risc de patir diabetis tipus 2",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "diabetes"
+      ]
     },
     {
       "title": "Descobreixen el procés mitjançant el qual els llegums ajuden a reduir el risc de patir diabetis tipus 2",
@@ -2821,7 +3597,10 @@
       "links": [],
       "originalTitle": "Descobreixen el procés mitjançant el qual els llegums ajuden a reduir el risc de patir diabetis tipus 2",
       "year": "2024",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "diabetes"
+      ]
     },
     {
       "title": "Las personas con peso y perímetro de cintura excesivos tienen más riesgo de contraer el COVID-19",
@@ -2831,7 +3610,8 @@
       "links": [],
       "originalTitle": "Las personas con peso y perímetro de cintura excesivos tienen más riesgo de contraer el COVID-19",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Les persones amb pes i perímetre de cintura excessius tenen més risc de contraure el COVID-19",
@@ -2841,7 +3621,8 @@
       "links": [],
       "originalTitle": "Les persones amb pes i perímetre de cintura excessius tenen més risc de contraure el COVID-19",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Les persones amb pes i perímetre de cintura excessius tenen més risc de contraure la COVID-19",
@@ -2851,7 +3632,8 @@
       "links": [],
       "originalTitle": "Les persones amb pes i perímetre de cintura excessius tenen més risc de contraure la COVID-19",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Seguir una dieta mediterránea hipocalórica y hacer ejercicio retrasa la pérdida de masa muscular asociada a la edad - Centro de Investigación Biomédica en Red (CIBER)",
@@ -2861,7 +3643,12 @@
       "links": [],
       "originalTitle": "Seguir una dieta mediterránea hipocalórica y hacer ejercicio retrasa la pérdida de masa muscular asociada a la edad - Centro de Investigación Biomédica en Red (CIBER)",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "actividad física"
+      ]
     },
     {
       "title": "Seguir una dieta mediterránea hipocalórica y practicar ejercicio retrasa la pérdida de masa muscular asociada a la edad",
@@ -2871,7 +3658,12 @@
       "links": [],
       "originalTitle": "Seguir una dieta mediterránea hipocalórica y practicar ejercicio retrasa la pérdida de masa muscular asociada a la edad",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "actividad física"
+      ]
     },
     {
       "title": "Seguir una dieta mediterrània hipocalòrica i fer exercici retarda la pèrdua de massa muscular associada a l’edat",
@@ -2881,7 +3673,10 @@
       "links": [],
       "originalTitle": "Seguir una dieta mediterrània hipocalòrica i fer exercici retarda la pèrdua de massa muscular associada a l’edat",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "Seguir una dieta mediterrània hipocalòrica i practicar exercici retarda la pèrdua de massa muscular associada a l’edat",
@@ -2891,7 +3686,10 @@
       "links": [],
       "originalTitle": "Seguir una dieta mediterrània hipocalòrica i practicar exercici retarda la pèrdua de massa muscular associada a l’edat",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "La dieta mediterránea mejora la salud de nuestro hígado y se relaciona con los cambios en la microbiota - Centro de Investigación Biomédica en Red (CIBER)",
@@ -2901,7 +3699,12 @@
       "links": [],
       "originalTitle": "La dieta mediterránea mejora la salud de nuestro hígado y se relaciona con los cambios en la microbiota - Centro de Investigación Biomédica en Red (CIBER)",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "microbiota"
+      ]
     },
     {
       "title": "La dieta mediterránea mejora la salud de nuestro hígado y este hecho está relacionado con los cambios en la microbiota",
@@ -2911,7 +3714,12 @@
       "links": [],
       "originalTitle": "La dieta mediterránea mejora la salud de nuestro hígado y este hecho está relacionado con los cambios en la microbiota",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea",
+        "microbiota"
+      ]
     },
     {
       "title": "Identifican biomarcadores para pronosticar precozmente el deterioro cognitivo en personas mayores",
@@ -2921,7 +3729,8 @@
       "links": [],
       "originalTitle": "Identifican biomarcadores para pronosticar precozmente el deterioro cognitivo en personas mayores",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Identifiquen biomarcadors per pronosticar precoçment el deteriorament cognitiu en persones grans",
@@ -2931,7 +3740,8 @@
       "links": [],
       "originalTitle": "Identifiquen biomarcadors per pronosticar precoçment el deteriorament cognitiu en persones grans",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Identifiquen biomarcadors per pronosticar precoçment el deteriorament cognitiu en persones grans",
@@ -2941,7 +3751,8 @@
       "links": [],
       "originalTitle": "Identifiquen biomarcadors per pronosticar precoçment el deteriorament cognitiu en persones grans",
       "year": "2023",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Els Premis de Compromís Social Immaculada Sastre Miró reconeixen els treballs de tres estudiants de Dret, Nutrició i Enginyeria",
@@ -2951,7 +3762,10 @@
       "links": [],
       "originalTitle": "Els Premis de Compromís Social Immaculada Sastre Miró reconeixen els treballs de tres estudiants de Dret, Nutrició i Enginyeria",
       "year": "2022",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "Un estudio vincula la dieta mediterránea con cambios intestinales",
@@ -2961,7 +3775,11 @@
       "links": [],
       "originalTitle": "Un estudio vincula la dieta mediterránea con cambios intestinales",
       "year": "2021",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "dieta mediterránea"
+      ]
     },
     {
       "title": "Un estudi vincula la dieta mediterrània amb canvis intestinals",
@@ -2971,7 +3789,10 @@
       "links": [],
       "originalTitle": "Un estudi vincula la dieta mediterrània amb canvis intestinals",
       "year": "2021",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "Un equipo de investigación identifica una huella metabólica asociada a la percepción de saciedad - Sociedad Chilena de Obesidad",
@@ -2981,7 +3802,10 @@
       "links": [],
       "originalTitle": "Un equipo de investigación identifica una huella metabólica asociada a la percepción de saciedad - Sociedad Chilena de Obesidad",
       "year": "2021",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "obesidad"
+      ]
     },
     {
       "title": "Un equip investigador de la URV identifica una petjada metabòlica associada a la percepció de sacietat",
@@ -2991,7 +3815,8 @@
       "links": [],
       "originalTitle": "Un equip investigador de la URV identifica una petjada metabòlica associada a la percepció de sacietat",
       "year": "2021",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Seguir una dieta saludable ayuda a ralentiza el envejecimiento celular",
@@ -3001,7 +3826,11 @@
       "links": [],
       "originalTitle": "Seguir una dieta saludable ayuda a ralentiza el envejecimiento celular",
       "year": "2019",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición",
+        "envejecimiento"
+      ]
     },
     {
       "title": "Una dieta saludable alenteix l’envelliment cel·lular",
@@ -3011,7 +3840,10 @@
       "links": [],
       "originalTitle": "Una dieta saludable alenteix l’envelliment cel·lular",
       "year": "2019",
-      "tags": []
+      "tags": [],
+      "topics": [
+        "nutrición"
+      ]
     },
     {
       "title": "Els aliments amb índex glucèmic alt augmenten la possibilitat de patir fractures als ossos",
@@ -3021,7 +3853,8 @@
       "links": [],
       "originalTitle": "Els aliments amb índex glucèmic alt augmenten la possibilitat de patir fractures als ossos",
       "year": "2018",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Relacionen el consum habitual de iogurt descremat amb la reducció del risc d’aparició de cataractes",
@@ -3031,7 +3864,8 @@
       "links": [],
       "originalTitle": "Relacionen el consum habitual de iogurt descremat amb la reducció del risc d’aparició de cataractes",
       "year": "2018",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "El consum de vitamina K fa reduir el risc de cataractes",
@@ -3041,7 +3875,8 @@
       "links": [],
       "originalTitle": "El consum de vitamina K fa reduir el risc de cataractes",
       "year": "2017",
-      "tags": []
+      "tags": [],
+      "topics": []
     },
     {
       "title": "Consumir oli d’oliva verge redueix un 51% el risc de tenir una fractura osteoporòtica",
@@ -3051,7 +3886,92 @@
       "links": [],
       "originalTitle": "Consumir oli d’oliva verge redueix un 51% el risc de tenir una fractura osteoporòtica",
       "year": "2017",
-      "tags": []
+      "tags": [],
+      "topics": []
+    }
+  ],
+  "proyectos": [
+    {
+      "title": "Código de R utilizado en publicaciones científicas",
+      "url": "https://github.com/GavilanBiost/publicaciones",
+      "meta": "GITHUB · R",
+      "description": "Código de análisis estadístico reproducible usado en publicaciones científicas, con scripts de R para metabolómica, estudios de nutrición y datos ómicos.",
+      "links": [
+        {
+          "label": "Ver repositorio",
+          "url": "https://github.com/GavilanBiost/publicaciones"
+        }
+      ],
+      "originalTitle": "Código de R utilizado en publicaciones científicas",
+      "year": "",
+      "tags": [
+        "R",
+        "publicaciones",
+        "metabolómica",
+        "nutrición"
+      ],
+      "topics": [
+        "nutrición",
+        "R",
+        "metabolómica",
+        "ómicas",
+        "publicaciones"
+      ]
+    },
+    {
+      "title": "Representación de mujeres en publicaciones científicas",
+      "url": "https://github.com/GavilanBiost/Representacion_de_mujeres_en_publicaciones_cientificas",
+      "meta": "GITHUB · JAVASCRIPT / R",
+      "description": "Análisis interactivo de la representación de las mujeres como autoras de publicaciones científicas. Visualizaciones en Observable y análisis en R para explorar la brecha de género en la autoría científica.",
+      "links": [
+        {
+          "label": "Ver visualización",
+          "url": "https://observablehq.com/embed/038d1256a8a2dbea@263?cell="
+        },
+        {
+          "label": "Ver repositorio",
+          "url": "https://github.com/GavilanBiost/Representacion_de_mujeres_en_publicaciones_cientificas"
+        }
+      ],
+      "originalTitle": "Representación de mujeres en publicaciones científicas",
+      "year": "",
+      "tags": [
+        "mujeres",
+        "publicaciones",
+        "visualización"
+      ],
+      "topics": [
+        "R",
+        "mujeres",
+        "visualización",
+        "publicaciones"
+      ]
+    },
+    {
+      "title": "HIDRIX: Gemelo Digital Hídrico",
+      "url": "https://github.com/GavilanBiost/HIDRIX",
+      "meta": "GITHUB · PYTHON",
+      "description": "Análisis y visualización de la vulnerabilidad hídrica en el área metropolitana de Barcelona. Datos operativos, socioeconómicos y climáticos alimentan un Índice de Vulnerabilidad Hídrica con machine learning y cuadros de mando interactivos en Dash/Plotly.",
+      "links": [
+        {
+          "label": "Ver repositorio",
+          "url": "https://github.com/GavilanBiost/HIDRIX"
+        }
+      ],
+      "originalTitle": "HIDRIX: Gemelo Digital Hídrico",
+      "year": "",
+      "tags": [
+        "HIDRIX",
+        "Python",
+        "agua",
+        "machine learning"
+      ],
+      "topics": [
+        "machine learning",
+        "Python",
+        "HIDRIX",
+        "visualización"
+      ]
     }
   ]
 }
