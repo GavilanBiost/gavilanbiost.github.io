@@ -18,7 +18,6 @@ VOCABULARIO = {
     "Python": r"python",
     "dieta mediterránea": r"dieta mediterranea|mediterranean (?:style )?diet\w*|meddiet",
     "microbiota": r"microbiot\w*|microbiom\w*",
-    "HIDRIX": r"hidrix",
     "obesidad": r"obes\w*|overweight|sobrepeso",
     "mujeres": r"mujer(?:es)?|women|females?",
     "supervivencia": r"supervivencia|survival|cox|hazards?",
@@ -92,10 +91,12 @@ def index_topics(index):
     patterns = dict(VOCABULARIO)
     tags = Counter(tag for cards in index.values() for card in cards
                    for tag in set(card.get("tags", [])))
+    # Estas etiquetas siguen disponibles en el buscador y en las fichas.
+    excluded = {"blog", "hidrix"}
     known = {normalize(label) for label in patterns}
     for tag in sorted(tags):
         key = normalize(tag)
-        if tags[tag] >= 2 and key and key != "blog" and key not in known:
+        if tags[tag] >= 2 and key and key not in excluded and key not in known:
             patterns[tag] = re.escape(key)
             known.add(key)
 

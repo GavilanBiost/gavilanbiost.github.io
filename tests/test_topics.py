@@ -32,6 +32,15 @@ class Topics(unittest.TestCase):
             topics.index_topics({"tutoriales": [card]})
         self.assertEqual(card["topics"], ["machine learning", "nutrición", "dieta mediterránea"])
 
+    def test_project_name_stays_searchable_but_out_of_cloud(self):
+        cards = [{"url": url, "title": "HIDRIX", "tags": ["HIDRIX", "Python"]}
+                 for url in ("a", "b")]
+        cloud = topics.index_topics({"proyectos": cards})
+        self.assertEqual([item["label"] for item in cloud], ["Python"])
+        for card in cards:
+            self.assertIn("HIDRIX", card["tags"])
+            self.assertNotIn("HIDRIX", card["topics"])
+
     def test_short_terms_and_empty_cloud(self):
         self.assertEqual(topics.index_topics({}), [])
         paper = {"title": "RNA and social risk", "description": "Smith R, Taylor IA", "url": "a"}
