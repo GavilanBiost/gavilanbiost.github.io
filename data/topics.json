@@ -8,7 +8,7 @@
   },
   {
     "label": "nutrición",
-    "count": 88,
+    "count": 96,
     "papers": 42,
     "posts": 12,
     "weight": 1.0
@@ -43,7 +43,7 @@
   },
   {
     "label": "biomarcadores",
-    "count": 21,
+    "count": 23,
     "papers": 3,
     "posts": 11,
     "weight": 0.80144
@@ -64,7 +64,7 @@
   },
   {
     "label": "microbiota",
-    "count": 25,
+    "count": 27,
     "papers": 9,
     "posts": 6,
     "weight": 0.67928
@@ -85,7 +85,7 @@
   },
   {
     "label": "composición corporal",
-    "count": 18,
+    "count": 19,
     "papers": 12,
     "posts": 1,
     "weight": 0.42704
@@ -134,7 +134,7 @@
   },
   {
     "label": "diabetes",
-    "count": 30,
+    "count": 32,
     "papers": 11,
     "posts": 6,
     "weight": 0.69709
@@ -148,7 +148,7 @@
   },
   {
     "label": "cognición",
-    "count": 16,
+    "count": 19,
     "papers": 6,
     "posts": 2,
     "weight": 0.39446
