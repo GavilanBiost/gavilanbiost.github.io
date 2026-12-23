@@ -8,7 +8,7 @@
   },
   {
     "label": "nutrición",
-    "count": 96,
+    "count": 99,
     "papers": 42,
     "posts": 12,
     "weight": 1.0
@@ -57,7 +57,7 @@
   },
   {
     "label": "dieta mediterránea",
-    "count": 30,
+    "count": 31,
     "papers": 16,
     "posts": 3,
     "weight": 0.61568
@@ -78,14 +78,14 @@
   },
   {
     "label": "obesidad",
-    "count": 20,
+    "count": 21,
     "papers": 14,
     "posts": 1,
     "weight": 0.46448
   },
   {
     "label": "composición corporal",
-    "count": 19,
+    "count": 20,
     "papers": 12,
     "posts": 1,
     "weight": 0.42704
@@ -169,7 +169,7 @@
   },
   {
     "label": "actividad física",
-    "count": 20,
+    "count": 21,
     "papers": 8,
     "posts": 4,
     "weight": 0.57342
