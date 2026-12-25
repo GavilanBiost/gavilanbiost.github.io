@@ -8,7 +8,7 @@
   },
   {
     "label": "nutrición",
-    "count": 100,
+    "count": 97,
     "papers": 42,
     "posts": 12,
     "weight": 1.0
@@ -43,7 +43,7 @@
   },
   {
     "label": "biomarcadores",
-    "count": 23,
+    "count": 21,
     "papers": 3,
     "posts": 11,
     "weight": 0.80144
@@ -64,7 +64,7 @@
   },
   {
     "label": "microbiota",
-    "count": 27,
+    "count": 25,
     "papers": 9,
     "posts": 6,
     "weight": 0.67928
@@ -78,14 +78,14 @@
   },
   {
     "label": "obesidad",
-    "count": 21,
+    "count": 20,
     "papers": 14,
     "posts": 1,
     "weight": 0.46448
   },
   {
     "label": "composición corporal",
-    "count": 20,
+    "count": 19,
     "papers": 12,
     "posts": 1,
     "weight": 0.42704
@@ -120,7 +120,7 @@
   },
   {
     "label": "cardiovascular",
-    "count": 24,
+    "count": 23,
     "papers": 16,
     "posts": 4,
     "weight": 0.66165
@@ -134,7 +134,7 @@
   },
   {
     "label": "diabetes",
-    "count": 32,
+    "count": 30,
     "papers": 11,
     "posts": 6,
     "weight": 0.69709
@@ -148,7 +148,7 @@
   },
   {
     "label": "cognición",
-    "count": 19,
+    "count": 16,
     "papers": 6,
     "posts": 2,
     "weight": 0.39446
