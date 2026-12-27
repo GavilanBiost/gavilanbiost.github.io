@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://gavilanbiost.com/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://gavilanbiost.com/posts.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://gavilanbiost.com/news.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -103,6 +103,30 @@
     </image:image>
     <image:image>
       <image:loc>https://gavilanbiost.com/img/posts/cada-cuanto-sabemos-que-nos-hemos-equivocado/metabolomica-contexto-intervencion.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://gavilanbiost.com/post/cinco-tablas-composicion-alimentos.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://gavilanbiost.com/img/posts/cinco-tablas-composicion-alimentos/tablas-composicion-og.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gavilanbiost.com/img/posts/cinco-tablas-composicion-alimentos/panes-horno-nueva-florida.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gavilanbiost.com/img/posts/cinco-tablas-composicion-alimentos/hidratos-totales-disponibles.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gavilanbiost.com/img/posts/cinco-tablas-composicion-alimentos/quintiles-fibra-pan.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gavilanbiost.com/img/posts/cinco-tablas-composicion-alimentos/fosfatidilcolina-especies.webp</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://gavilanbiost.com/img/posts/cinco-tablas-composicion-alimentos/equivalencias-metabolitos.webp</image:loc>
     </image:image>
   </url>
   <url>

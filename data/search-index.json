@@ -1,6 +1,32 @@
 {
   "posts": [
     {
+      "title": "Cinco tablas de composición, cinco respuestas distintas",
+      "url": "/post/cinco-tablas-composicion-alimentos.html",
+      "meta": "BLOG · 27/12/2026",
+      "description": "¿Qué cambia al usar distintas tablas de composición de alimentos? En una simulación con la misma media de fibra, 93 de 200 personas cambian de quintil.",
+      "links": [
+        {
+          "label": "Leer post",
+          "url": "/post/cinco-tablas-composicion-alimentos.html"
+        }
+      ],
+      "originalTitle": "Cinco tablas de composición, cinco respuestas distintas",
+      "year": "2026",
+      "tags": [
+        "blog"
+      ],
+      "topics": [
+        "nutrición",
+        "metabolómica",
+        "biomarcadores",
+        "cohortes",
+        "metabolitos",
+        "ómicas",
+        "diabetes"
+      ]
+    },
+    {
       "title": "Diez relojes en un tubo de sangre",
       "url": "/post/relojes-proteomicos-edad-biologica.html",
       "meta": "BLOG · 20/12/2026",

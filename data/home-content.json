@@ -1,6 +1,23 @@
 {
   "posts": [
     {
+      "title": "Cinco tablas de composición, cinco respuestas distintas",
+      "url": "/post/cinco-tablas-composicion-alimentos.html",
+      "meta": "BLOG · 27/12/2026",
+      "description": "¿Qué cambia al usar distintas tablas de composición de alimentos? En una simulación con la misma media de fibra, 93 de 200 personas cambian de quintil.",
+      "links": [
+        {
+          "label": "Leer post",
+          "url": "/post/cinco-tablas-composicion-alimentos.html"
+        }
+      ],
+      "originalTitle": "Cinco tablas de composición, cinco respuestas distintas",
+      "year": "2026",
+      "tags": [
+        "blog"
+      ]
+    },
+    {
       "title": "Diez relojes en un tubo de sangre",
       "url": "/post/relojes-proteomicos-edad-biologica.html",
       "meta": "BLOG · 20/12/2026",
@@ -29,23 +46,6 @@
         }
       ],
       "originalTitle": "La maldición de la dimensionalidad",
-      "year": "2026",
-      "tags": [
-        "blog"
-      ]
-    },
-    {
-      "title": "La dieta no es una variable",
-      "url": "/post/la-dieta-no-es-una-variable.html",
-      "meta": "BLOG · 07/12/2026",
-      "description": "Cómo influyen las recetas, las raciones, el procesado y la memoria al medir la dieta, y qué aportan las ontologías y los biomarcadores.",
-      "links": [
-        {
-          "label": "Leer post",
-          "url": "/post/la-dieta-no-es-una-variable.html"
-        }
-      ],
-      "originalTitle": "La dieta no es una variable",
       "year": "2026",
       "tags": [
         "blog"
