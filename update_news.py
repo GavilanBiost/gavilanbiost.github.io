@@ -7,8 +7,8 @@ import xml.etree.ElementTree as ET
 from datetime import datetime
 from datetime import timedelta
 from email.utils import parsedate_to_datetime
-from urllib.parse import quote_plus
-from urllib.parse import urlparse
+from pathlib import Path
+from urllib.parse import parse_qs, parse_qsl, quote_plus, urlparse
 
 import requests
 import urllib3
@@ -18,7 +18,7 @@ urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 import home_data
 import layout
 
-MAX_NEWS = 400  # Obtener mas noticias para cubrir historico
+ARCHIVE_FILE = "data/news_archive.json"
 NEWS_PROVIDERS = [
     {
         "name": "Google News",
@@ -423,28 +423,88 @@ def resolve_article_url(raw_url: str) -> str:
     return raw_url
 
 
-def build_dedupe_key(
-    title: str,
-    link: str,
-    pub_date: str,
-    source: str,
-) -> str:
-    normalized_title = normalize_text(title or "sin titulo")
-    if len(normalized_title) > 140:
-        normalized_title = normalized_title[:140]
+def article_key(link: str) -> tuple:
+    """Identifica el artículo aunque cambien el protocolo o las etiquetas de campaña."""
+    url = urlparse(link)
+    if url.hostname in {"www.bing.com", "bing.com"} and url.path == "/news/apiclick.aspx":
+        target = parse_qs(url.query).get("url", [""])[0]
+        if urlparse(target).scheme in {"http", "https"}:
+            url = urlparse(target)
+    host = (url.hostname or "").removeprefix("www.")
+    query = tuple(sorted(
+        (k, v) for k, v in parse_qsl(url.query, keep_blank_values=True)
+        if not k.lower().startswith("utm_") and k.lower() not in {"gclid", "fbclid"}
+    ))
+    if host == "news.google.com":
+        return host, url.path.removeprefix("/rss"), ()
+    return host, url.path.rstrip("/"), url.params, query
 
-    domain = ""
-    if link:
-        parsed = urlparse(link)
-        domain = (parsed.netloc or "").lower()
-        if domain.startswith("www."):
-            domain = domain[4:]
 
-    if not domain:
-        domain = normalize_text(source or "desconocido")
+def headline_key(item: dict) -> tuple:
+    """Google añade el medio al título. Bing a menudo solo identifica el portal."""
+    title = item["title"]
+    source = item["source"]
+    headline, sep, suffix = title.rpartition(" - ")
+    if sep and normalize_text(suffix) == normalize_text(source):
+        title = headline
+    if source.startswith(("Bing News", "Google News")):
+        source = article_key(item["link"])[0]
 
-    normalized_date = pub_date if pub_date and pub_date != "Fecha no disponible" else ""
-    return f"{normalized_title}|{domain}|{normalized_date}"
+    # Conservar también titulares en alfabetos no latinos.
+    def key(text):
+        text = unicodedata.normalize("NFKD", text.casefold())
+        return "".join(ch for ch in text if ch.isalnum())
+
+    return key(source), key(title)
+
+
+def merge_news(items: list[dict], excluded: list[str]) -> list[dict]:
+    """Conservar las menciones por medio y preferir enlaces directos a Google News."""
+    def via_google(item):
+        return urlparse(item["link"]).hostname in {"news.google.com", "www.news.google.com"}
+
+    kept = []
+    urls = set()
+    headlines = set()
+    dated_headlines = set()
+    for pos, item in sorted(enumerate(items), key=lambda pair: via_google(pair[1])):
+        title = normalize_text(item["title"])
+        if any(fragment in title for fragment in excluded):
+            continue
+        url = article_key(item["link"])
+        headline = headline_key(item)
+        dated = (headline, item["pub_date"])
+        if url in urls or dated in dated_headlines or (via_google(item) and headline in headlines):
+            continue
+        urls.add(url)
+        headlines.add(headline)
+        dated_headlines.add(dated)
+        kept.append((pos, item))
+
+    # La ordenación estable conserva el orden de las noticias del mismo día.
+    return [item for _, item in sorted(kept, key=lambda pair: (-pair[1]["pub_dt"].toordinal(), pair[0]))]
+
+
+def read_archive() -> list[dict]:
+    """El histórico es obligatorio. Un error de lectura debe detener la publicación."""
+    with open(ARCHIVE_FILE, encoding="utf-8") as f:
+        items = json.load(f)
+    if not isinstance(items, list) or not items:
+        raise ValueError("Histórico de noticias vacío o inválido")
+    for item in items:
+        item["pub_dt"], _ = extract_date_from_text(item["pub_date"])
+    return items
+
+
+def save_archive(items: list[dict]) -> None:
+    records = [
+        {key: item[key] for key in ("title", "link", "source", "pub_date")}
+        for item in items
+    ]
+    path = Path(ARCHIVE_FILE)
+    temp = path.with_suffix(".tmp")
+    temp.write_text(json.dumps(records, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    temp.replace(path)
 
 
 def build_search_queries(use_date_windows: bool = True) -> list[str]:
@@ -468,7 +528,7 @@ def build_search_queries(use_date_windows: bool = True) -> list[str]:
 
 
 def register_candidate(
-    all_news: dict,
+    all_news: list[dict],
     *,
     title: str,
     link: str,
@@ -478,7 +538,8 @@ def register_candidate(
     content: str = "",
     trusted: bool = False,
 ) -> None:
-    if not title and not description:
+    url = urlparse(link)
+    if not title or url.scheme not in {"http", "https"} or not url.hostname:
         return
 
     if is_homonym(f"{title} {description} {content}"):
@@ -511,43 +572,23 @@ def register_candidate(
     if pub_dt == datetime.min:
         pub_dt, pub_date = extract_relative_date_from_text(combined_text)
 
-    key = build_dedupe_key(title=title, link=link, pub_date=pub_date, source=source)
-    existing = all_news.get(key)
-    candidate = {
+    all_news.append({
         "title": title,
         "link": link,
         "source": source,
         "pub_date": pub_date,
         "pub_dt": pub_dt,
-    }
-
-    if existing is None or candidate["pub_dt"] > existing["pub_dt"]:
-        all_news[key] = candidate
-
-
-def drop_google_duplicates(news_items: list[dict]) -> list[dict]:
-    """Quita las entradas de Google News cuyo articulo ya llega con enlace directo.
-
-    Google titula "Titular - Medio" y enlaza a news.google.com, asi que no
-    coincide con la clave de deduplicado de la misma noticia en otra fuente.
-    """
-    direct_titles = {
-        normalize_text(item["title"])
-        for item in news_items
-        if "news.google.com" not in (item["link"] or "")
-    }
-    kept = []
-    for item in news_items:
-        if "news.google.com" in (item["link"] or ""):
-            headline = item["title"].rsplit(" - ", 1)[0]
-            if normalize_text(headline) in direct_titles:
-                continue
-        kept.append(item)
-    return kept
+    })
 
 
 def fetch_news() -> list[dict]:
-    all_news = {}
+    archive = read_archive()
+    # Si el archivo se truncó aunque siga siendo JSON válido, no publicar el recorte.
+    published = home_data.read_search_index().get("noticias", [])
+    saved_links = {item["link"] for item in archive}
+    if any(card["url"] not in saved_links for card in published):
+        raise ValueError("Faltan noticias publicadas en el histórico")
+    all_news = []
 
     for provider in NEWS_PROVIDERS:
         provider_name = provider["name"]
@@ -620,9 +661,10 @@ def fetch_news() -> list[dict]:
             manual_news = json.load(f)
     except FileNotFoundError:
         manual_news = []
+    manual = []
     for entry in manual_news:
         register_candidate(
-            all_news,
+            manual,
             title=entry["title"],
             link=entry["link"],
             description="",
@@ -631,19 +673,13 @@ def fetch_news() -> list[dict]:
             trusted=True,
         )
 
-    try:
-        with open(EXCLUDED_NEWS_FILE, encoding="utf-8") as f:
-            excluded = [normalize_text(title) for title in json.load(f)]
-    except FileNotFoundError:
-        excluded = []
+    with open(EXCLUDED_NEWS_FILE, encoding="utf-8") as f:
+        excluded = list(filter(None, map(normalize_text, json.load(f))))
 
-    deduped = [
-        item
-        for item in drop_google_duplicates(list(all_news.values()))
-        if not any(fragment in normalize_text(item["title"]) for fragment in excluded)
-    ]
-    deduped.sort(key=lambda x: x["pub_dt"], reverse=True)
-    return deduped[:MAX_NEWS]
+    # Las correcciones manuales tienen prioridad. Los feeds solo añaden menciones.
+    merged = merge_news(manual + archive + all_news, excluded)
+    print(f"Histórico: {len(archive)}. Total tras revisar las fuentes: {len(merged)}")
+    return merged
 
 
 def news_year(item: dict) -> str:
@@ -744,4 +780,5 @@ if __name__ == "__main__":
 
     # Crear página de archivo con todas las noticias por año
     create_news_page(all_news)
+    save_archive(all_news)
     print(f"✓ news.html creado con {len(all_news)} noticias agrupadas por año")
