@@ -8,7 +8,7 @@
   },
   {
     "label": "nutrición",
-    "count": 112,
+    "count": 120,
     "papers": 42,
     "posts": 13,
     "weight": 1.0
@@ -43,7 +43,7 @@
   },
   {
     "label": "biomarcadores",
-    "count": 26,
+    "count": 27,
     "papers": 3,
     "posts": 12,
     "weight": 0.81042
@@ -64,7 +64,7 @@
   },
   {
     "label": "microbiota",
-    "count": 29,
+    "count": 30,
     "papers": 9,
     "posts": 6,
     "weight": 0.66879
@@ -134,7 +134,7 @@
   },
   {
     "label": "diabetes",
-    "count": 39,
+    "count": 41,
     "papers": 11,
     "posts": 7,
     "weight": 0.7219
@@ -211,7 +211,7 @@
   },
   {
     "label": "mortalidad",
-    "count": 15,
+    "count": 17,
     "papers": 3,
     "posts": 4,
     "weight": 0.49442
