@@ -8,7 +8,7 @@
   },
   {
     "label": "nutrición",
-    "count": 120,
+    "count": 121,
     "papers": 42,
     "posts": 13,
     "weight": 1.0
@@ -57,14 +57,14 @@
   },
   {
     "label": "dieta mediterránea",
-    "count": 38,
+    "count": 39,
     "papers": 16,
     "posts": 3,
     "weight": 0.61233
   },
   {
     "label": "microbiota",
-    "count": 30,
+    "count": 31,
     "papers": 9,
     "posts": 6,
     "weight": 0.66879
@@ -120,7 +120,7 @@
   },
   {
     "label": "cardiovascular",
-    "count": 25,
+    "count": 26,
     "papers": 16,
     "posts": 4,
     "weight": 0.65587
@@ -169,7 +169,7 @@
   },
   {
     "label": "actividad física",
-    "count": 24,
+    "count": 25,
     "papers": 8,
     "posts": 4,
     "weight": 0.56648
