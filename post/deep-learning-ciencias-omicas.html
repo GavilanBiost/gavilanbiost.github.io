@@ -136,7 +136,25 @@
             ]
         },
         "articleSection": "Inteligencia artificial",
-        "wordCount": 1835
+        "wordCount": 1835,
+        "citation": [
+            "https://www.nature.com/articles/s41576-019-0122-6",
+            "https://www.nature.com/articles/nbt.3300",
+            "https://www.nature.com/articles/nmeth.3547",
+            "https://genome.cshlp.org/content/28/5/739",
+            "https://www.nature.com/articles/s41592-018-0229-2",
+            "https://www.nature.com/articles/s41592-021-01252-x",
+            "https://academic.oup.com/bioinformatics/article/37/15/2112/6128680",
+            "https://www.nature.com/articles/s41586-023-06139-9",
+            "https://www.nature.com/articles/s41592-024-02201-0",
+            "https://www.nature.com/articles/s41586-021-03819-2",
+            "https://www.science.org/doi/10.1126/science.ade2574",
+            "https://link.springer.com/article/10.1186/s13059-017-1382-0",
+            "https://www.nature.com/articles/s41587-021-01206-w",
+            "https://www.nature.com/articles/s41467-021-21312-2",
+            "https://www.nature.com/articles/s41592-024-02359-7",
+            "https://www.nature.com/articles/s41467-019-11112-0"
+        ]
     }
     </script>
     <meta name="post-image" content="https://gavilanbiost.com/img/posts/deep-learning-ciencias-omicas/cnn-omicas-og.jpg">
@@ -174,7 +192,7 @@
                 <article class="post-body article-body" id="post-body">
                     <p>Este verano he aprovechado para aprender sobre el uso del deep learning en ciencias ómicas. No es un tema sencillo. Son modelos que pueden aportar mucho, pero que, de buenas a primeras, no tienen una implementación sencilla.</p>
 
-                    <p>El deep learning es el método de moda &ldquo;actual&rdquo; y se ha convertido en la elección para muchas tareas ómicas porque los datos genómicos, transcriptómicos y proteómicos son de alta dimensionalidad (p >> n), no lineales y multimodales, condiciones en las que las redes neuronales profundas aprenden representaciones útiles que los métodos lineales no captan.</p>
+                    <p>El deep learning es el método de moda &ldquo;actual&rdquo; y se ha convertido en la elección para muchas tareas ómicas porque los datos genómicos, transcriptómicos y proteómicos son de alta dimensionalidad (p >> n), no lineales y multimodales, condiciones en las que las redes neuronales profundas aprenden representaciones útiles que los métodos lineales no captan (<a href="https://www.nature.com/articles/s41576-019-0122-6">Eraslan et al., Nat Rev Genet 2019</a>).</p>
 
                     <p>Las arquitecturas más conocidas son CNN para secuencias regulatorias (DeepBind, Basenji), autoencoders/VAE para single-cell e integración (scVI), transformers/modelos de lenguaje (Enformer, DNABERT, Geneformer, scGPT, ESMFold) y GNN para redes de interacción, y luego tenemos AlphaFold2, que revolucionó la proteómica estructural.</p>
 
@@ -202,7 +220,7 @@
                     <p>En términos generales, los modelos no son nuevos, son los mismos que se emplean para otras funciones en áreas como logística, finanzas o en el propio ChatGPT. El matiz está en los datos, que aportan direccionalidad y foco. Haré un pequeño recorrido por cada una de ellas:</p>
 
                     <h3>Redes neuronales convolucionales (CNN) para secuencias de ADN</h3>
-                    <p>Las CNN se diseñaron originalmente para la visión por computadora, es decir, para imitar con un algoritmo la visión humana de las imágenes. Detectan motivos de secuencia (análogos a los filtros de imagen) a lo largo de las secuencias de ADN. El pionero para este fin fue DeepBind, capaz de predecir las especificidades de unión de proteínas a ADN y ARN y de superar a los métodos previos, incluso entrenando con datos in vitro y evaluando in vivo. También tenemos DeepSEA, que predice los efectos de variantes no codificantes sobre la cromatina, y más tarde apareció Basenji, que extendió estas ideas a la predicción de la actividad regulatoria a lo largo de los cromosomas mediante convoluciones dilatadas para capturar un contexto genómico más amplio.</p>
+                    <p>Las CNN se diseñaron originalmente para la visión por computadora, es decir, para imitar con un algoritmo la visión humana de las imágenes. Detectan motivos de secuencia (análogos a los filtros de imagen) a lo largo de las secuencias de ADN. El pionero para este fin fue <a href="https://www.nature.com/articles/nbt.3300">DeepBind</a>, capaz de predecir las especificidades de unión de proteínas a ADN y ARN y de superar a los métodos previos, incluso entrenando con datos in vitro y evaluando in vivo. También tenemos <a href="https://www.nature.com/articles/nmeth.3547">DeepSEA</a>, que predice los efectos de variantes no codificantes sobre la cromatina, y más tarde apareció <a href="https://genome.cshlp.org/content/28/5/739">Basenji</a>, que extendió estas ideas a la predicción de la actividad regulatoria a lo largo de los cromosomas mediante convoluciones dilatadas para capturar un contexto genómico más amplio.</p>
                     <picture><source type="image/webp" srcset="/img/posts/deep-learning-ciencias-omicas/cnn-860.webp 860w, /img/posts/deep-learning-ciencias-omicas/cnn.webp 1448w" sizes="(max-width: 900px) calc(100vw - 40px), 860px"><img alt="CNN para secuencias de ADN: codificación one-hot, filtros convolucionales, motivos, pooling, capa densa y predicción." decoding="async" fetchpriority="high" height="1086" sizes="(max-width: 900px) calc(100vw - 40px), 860px" src="/img/posts/deep-learning-ciencias-omicas/cnn.webp" srcset="/img/posts/deep-learning-ciencias-omicas/cnn-860.webp 860w, /img/posts/deep-learning-ciencias-omicas/cnn.webp 1448w" width="1448"/></picture>
 
                     <h3>RNN/LSTM para datos secuenciales</h3>
@@ -210,11 +228,11 @@
                     <picture><source type="image/webp" srcset="/img/posts/deep-learning-ciencias-omicas/rnn-lstm-860.webp 860w, /img/posts/deep-learning-ciencias-omicas/rnn-lstm.webp 1448w" sizes="(max-width: 900px) calc(100vw - 40px), 860px"><img alt="Red RNN/LSTM con entradas y salidas secuenciales, estado oculto y memoria que se propagan entre celdas." decoding="async" height="1086" loading="lazy" sizes="(max-width: 900px) calc(100vw - 40px), 860px" src="/img/posts/deep-learning-ciencias-omicas/rnn-lstm.webp" srcset="/img/posts/deep-learning-ciencias-omicas/rnn-lstm-860.webp 860w, /img/posts/deep-learning-ciencias-omicas/rnn-lstm.webp 1448w" width="1448"/></picture>
 
                     <h3>Autoencoders y VAE para la reducción de dimensionalidad y la integración</h3>
-                    <p>Los autoencoders variacionales (VAE) aprenden representaciones latentes compactas de datos de alta dimensionalidad. scVI es el ejemplo canónico: utiliza optimización estocástica y redes neuronales profundas para representar probabilísticamente la expresión génica en células individuales, corrigiendo los batch effects y modelando el ruido técnico. Se usa para la corrección de lote, la visualización, el clustering y la expresión diferencial, y constituye la base de la integración multiómica en single-cell.</p>
+                    <p>Los autoencoders variacionales (VAE) aprenden representaciones latentes compactas de datos de alta dimensionalidad. <a href="https://www.nature.com/articles/s41592-018-0229-2">scVI</a> es el ejemplo canónico: utiliza optimización estocástica y redes neuronales profundas para representar probabilísticamente la expresión génica en células individuales, corrigiendo los batch effects y modelando el ruido técnico. Se usa para la corrección de lote, la visualización, el clustering y la expresión diferencial, y constituye la base de la integración multiómica en single-cell.</p>
                     <picture><source type="image/webp" srcset="/img/posts/deep-learning-ciencias-omicas/autoencoders-vae-860.webp 860w, /img/posts/deep-learning-ciencias-omicas/autoencoders-vae.webp 1448w" sizes="(max-width: 900px) calc(100vw - 40px), 860px"><img alt="Autoencoder variacional: el encoder estima una distribución latente, se muestrea un vector y el decoder reconstruye los datos." decoding="async" height="1086" loading="lazy" sizes="(max-width: 900px) calc(100vw - 40px), 860px" src="/img/posts/deep-learning-ciencias-omicas/autoencoders-vae.webp" srcset="/img/posts/deep-learning-ciencias-omicas/autoencoders-vae-860.webp 860w, /img/posts/deep-learning-ciencias-omicas/autoencoders-vae.webp 1448w" width="1448"/></picture>
 
                     <h3>Transformers y modelos de lenguaje biológicos</h3>
-                    <p>Los transformers, con su mecanismo de atención, capturan dependencias a largo alcance. Aquí tenemos Enformer de DeepMind, que se entrena a resolución de 128 pb sobre 200 kb de secuencia de entrada. También tenemos DNABERT, que adapta BERT al &ldquo;lenguaje&rdquo; del ADN no codificante, o Geneformer, un modelo de atención preentrenado sobre el corpus Genecorpus-30M, que contiene aproximadamente 29,9 millones (29.900.531) de transcriptomas humanos de célula única ensamblados en junio de 2021 (la versión V2 se amplió después a unos 104 millones) que permite hacer predicciones con datos limitados y ha identificado dianas terapéuticas candidatas para cardiomiopatía. Por no extenderme mucho en este punto, os dejo otros modelos similares: scGPT (Cui et al., Nat Methods 2024), un modelo fundacional preentrenado aplicable a la anotación de tipos celulares, la integración multilote y multiómica y la predicción de la respuesta a perturbaciones; el famoso AlphaFold2, que resolvió el problema del plegamiento de proteínas; y ESMFold, que utiliza un modelo de lenguaje de proteínas escalado para predecir la estructura a partir de una única secuencia.</p>
+                    <p>Los transformers, con su mecanismo de atención, capturan dependencias a largo alcance. Aquí tenemos <a href="https://www.nature.com/articles/s41592-021-01252-x">Enformer</a> de DeepMind, que se entrena a resolución de 128 pb sobre 200 kb de secuencia de entrada. También tenemos <a href="https://academic.oup.com/bioinformatics/article/37/15/2112/6128680">DNABERT</a>, que adapta BERT al &ldquo;lenguaje&rdquo; del ADN no codificante, o <a href="https://www.nature.com/articles/s41586-023-06139-9">Geneformer</a>, un modelo de atención preentrenado sobre el corpus Genecorpus-30M, que contiene aproximadamente 29,9 millones (29.900.531) de transcriptomas humanos de célula única ensamblados en junio de 2021 (la versión V2 se amplió después a unos 104 millones) que permite hacer predicciones con datos limitados y ha identificado dianas terapéuticas candidatas para cardiomiopatía. Por no extenderme mucho en este punto, os dejo otros modelos similares: <a href="https://www.nature.com/articles/s41592-024-02201-0">scGPT</a> (Cui et al., Nat Methods 2024), un modelo fundacional preentrenado aplicable a la anotación de tipos celulares, la integración multilote y multiómica y la predicción de la respuesta a perturbaciones; el famoso <a href="https://www.nature.com/articles/s41586-021-03819-2">AlphaFold2</a>, que resolvió el problema del plegamiento de proteínas; y <a href="https://www.science.org/doi/10.1126/science.ade2574">ESMFold</a>, que utiliza un modelo de lenguaje de proteínas escalado para predecir la estructura a partir de una única secuencia.</p>
                     <picture><source type="image/webp" srcset="/img/posts/deep-learning-ciencias-omicas/transformers-860.webp 860w, /img/posts/deep-learning-ciencias-omicas/transformers.webp 1448w" sizes="(max-width: 900px) calc(100vw - 40px), 860px"><img alt="Transformer para secuencias biológicas: tokens, codificación posicional, atención, bloques transformer y predicción." decoding="async" height="1086" loading="lazy" sizes="(max-width: 900px) calc(100vw - 40px), 860px" src="/img/posts/deep-learning-ciencias-omicas/transformers.webp" srcset="/img/posts/deep-learning-ciencias-omicas/transformers-860.webp 860w, /img/posts/deep-learning-ciencias-omicas/transformers.webp 1448w" width="1448"/></picture>
 
                     <h3>Redes neuronales de grafos (GNN)</h3>
@@ -230,8 +248,8 @@
                     <p>El lenguaje predilecto para trabajar con estos modelos es, de lejos, Python. Los dos frameworks de base son PyTorch y TensorFlow/Keras. Sobre ellos se construyen los ecosistemas especializados:</p>
 
                     <ul>
-                        <li><strong>scanpy</strong>, toolkit escalable para análisis de expresión de célula única que maneja más de un millón de células y usa la estructura AnnData.</li>
-                        <li><strong>scvi-tools</strong>, librería de Python para análisis probabilístico de datos ómicos de célula única que implementa scVI y modelos relacionados.</li>
+                        <li><strong><a href="https://link.springer.com/article/10.1186/s13059-017-1382-0">scanpy</a></strong>, toolkit escalable para análisis de expresión de célula única que maneja más de un millón de células y usa la estructura AnnData.</li>
+                        <li><strong><a href="https://www.nature.com/articles/s41587-021-01206-w">scvi-tools</a></strong>, librería de Python para análisis probabilístico de datos ómicos de célula única que implementa scVI y modelos relacionados.</li>
                         <li><strong>DeepChem</strong> para química y descubrimiento de fármacos.</li>
                         <li><strong>PyTorch Geometric</strong> para GNN.</li>
                         <li><strong>Hugging Face</strong> para acceder a modelos biológicos preentrenados (DNABERT, ESM, Geneformer, scGPT).</li>
@@ -243,7 +261,7 @@
 
                     <ul>
                         <li><strong>DeepPINCS</strong> usa Keras/TensorFlow para predecir interacciones compuesto-proteína desde secuencias.</li>
-                        <li><strong>scDHA</strong> implementa un autoencoder jerárquico para el análisis de scRNA-seq (clustering, reducción de dimensionalidad, clasificación y pseudotempo).</li>
+                        <li><strong><a href="https://www.nature.com/articles/s41467-021-21312-2">scDHA</a></strong> implementa un autoencoder jerárquico para el análisis de scRNA-seq (clustering, reducción de dimensionalidad, clasificación y pseudotempo).</li>
                     </ul>
 
                     <p>Con Python se desarrollan modelos; con R se realiza la validación estadística y se construyen pipelines con Bioconductor.</p>
@@ -253,11 +271,11 @@
                     <p>Llegamos al punto clave: ¿cuán fácil es utilizar estos modelos? Respuesta rápida: poco.</p>
 
                     <ul>
-                        <li>Las redes profundas son difíciles de interpretar. Se usan técnicas de IA explicable (importancia por atención, mapas de saliencia, valores SHAP), pero la interpretabilidad se aplica, a menudo, ad hoc. Algunos autores recomiendan emplear varios métodos de interpretabilidad y comparar sus resultados, en lugar de confiar en un solo método.</li>
+                        <li>Las redes profundas son difíciles de interpretar. Se usan técnicas de IA explicable (importancia por atención, mapas de saliencia, valores SHAP), pero la interpretabilidad se aplica, a menudo, ad hoc. <a href="https://www.nature.com/articles/s41592-024-02359-7">Algunos autores</a> recomiendan emplear varios métodos de interpretabilidad y comparar sus resultados, en lugar de confiar en un solo método.</li>
                         <li>El gran caballo de Troya: los datos. Se requieren grandes volúmenes de datos y un alto coste computacional. Modelos como Enformer, AlphaFold2 y los modelos fundacionales requieren recursos computacionales considerables (GPU/TPU) para entrenarse, lo que constituye una GRAN barrera de entrada.</li>
                         <li>Otra limitación: cuando hay muchas más variables que muestras, los modelos pueden memorizar ruido en lugar de aprender una señal generalizable. Esto exige regularización y validación cruzada rigurosas y conjuntos de prueba independientes. Los datos genómicos, además, suelen estar muy desbalanceados (pocas variantes patogénicas frente a muchas benignas), lo que obliga a usar métricas como la precisión y el recall.</li>
                         <li>Otra de las limitaciones es la presencia de efectos de lote (variaciones técnicas entre experimentos, plataformas o laboratorios), que pueden confundirse con señal biológica. Modelos como scVI incorporan corrección de lote, pero evaluar y mitigar estos efectos en estudios ómicos a gran escala sigue siendo un problema importante para la reproducibilidad.</li>
-                        <li>La genómica humana está fuertemente sesgada hacia la ascendencia europea. El 67% de los estudios de este tipo incluyen exclusivamente participantes de ascendencia europea, otro 19% solo de ascendencia asiática oriental y apenas el 3,8% corresponde a cohortes de poblaciones africanas, hispanas o indígenas. En consecuencia, los polygenic risk scores derivados de datos europeos rinden significativamente peor en muestras no europeas (por ejemplo, en muestras de ascendencia africana: t = &minus;5,97; df = 24; p = 3,7 &times; 10&#8315;&sup6;). Esto amenaza directamente la equidad de las aplicaciones clínicas basadas en modelos entrenados con datos sesgados.</li>
+                        <li>La genómica humana está fuertemente sesgada hacia la ascendencia europea. El <a href="https://www.nature.com/articles/s41467-019-11112-0">67% de los estudios</a> de este tipo incluyen exclusivamente participantes de ascendencia europea, otro 19% solo de ascendencia asiática oriental y apenas el 3,8% corresponde a cohortes de poblaciones africanas, hispanas o indígenas. En consecuencia, los polygenic risk scores derivados de datos europeos rinden significativamente peor en muestras no europeas (por ejemplo, en muestras de ascendencia africana: t = &minus;5,97; df = 24; p = 3,7 &times; 10&#8315;&sup6;). Esto amenaza directamente la equidad de las aplicaciones clínicas basadas en modelos entrenados con datos sesgados.</li>
                         <li>También se peca de falta de validación clínica y externa y de generalización. Muchos modelos solo se validan internamente. La transferencia a nuevas poblaciones, tecnologías de secuenciación o tejidos suele degradar el rendimiento, lo que limita su uso clínico real y exige una validación externa prospectiva.</li>
                     </ul>
 
