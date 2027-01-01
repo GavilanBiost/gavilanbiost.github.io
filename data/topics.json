@@ -8,7 +8,7 @@
   },
   {
     "label": "nutrición",
-    "count": 121,
+    "count": 123,
     "papers": 42,
     "posts": 13,
     "weight": 1.0
@@ -43,7 +43,7 @@
   },
   {
     "label": "biomarcadores",
-    "count": 27,
+    "count": 28,
     "papers": 3,
     "posts": 12,
     "weight": 0.81042
@@ -57,14 +57,14 @@
   },
   {
     "label": "dieta mediterránea",
-    "count": 39,
+    "count": 40,
     "papers": 16,
     "posts": 3,
     "weight": 0.61233
   },
   {
     "label": "microbiota",
-    "count": 31,
+    "count": 32,
     "papers": 9,
     "posts": 6,
     "weight": 0.66879
@@ -134,7 +134,7 @@
   },
   {
     "label": "diabetes",
-    "count": 41,
+    "count": 42,
     "papers": 11,
     "posts": 7,
     "weight": 0.7219
@@ -169,7 +169,7 @@
   },
   {
     "label": "actividad física",
-    "count": 25,
+    "count": 26,
     "papers": 8,
     "posts": 4,
     "weight": 0.56648
@@ -211,7 +211,7 @@
   },
   {
     "label": "mortalidad",
-    "count": 17,
+    "count": 18,
     "papers": 3,
     "posts": 4,
     "weight": 0.49442
