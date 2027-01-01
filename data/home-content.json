@@ -154,6 +154,25 @@
   ],
   "publicaciones": [
     {
+      "title": "Metabolomics-based prediction of type 2 diabetes in two independent high-risk populations and potential modification effect by an intensive lifestyle intervention.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43251045/",
+      "meta": "METABOLISM: CLINICAL AND EXPERIMENTAL · 2026",
+      "description": "Cristina Razquin, Miguel A Martínez-González, Gonzalo Fernández-Duval, Estefanía Toledo, ..., Jesús García-Gavilán, ...",
+      "links": [
+        {
+          "label": "DOI",
+          "url": "https://doi.org/10.1016/j.metabol.2026.156908"
+        },
+        {
+          "label": "PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43251045/"
+        }
+      ],
+      "originalTitle": "Metabolomics-based prediction of type 2 diabetes in two independent high-risk populations and potential modification effect by an intensive lifestyle intervention.",
+      "year": "2026",
+      "tags": []
+    },
+    {
       "title": "Precision Nutrition at a Crossroads: From Biological Prediction to Contextual Implementation.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42994801/",
       "meta": "ADVANCES IN NUTRITION (BETHESDA, MD.) · 2026",
@@ -188,25 +207,6 @@
         }
       ],
       "originalTitle": "Metabolomic profiling of ultra-processed food consumption and cardiovascular risk in Spanish preschool children: a cross-sectional study.",
-      "year": "2026",
-      "tags": []
-    },
-    {
-      "title": "The Role of the Gut Microbiome in the Relationship Between the Mediterranean Diet and Cardiovascular Disease Risk.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42726368/",
-      "meta": "CURRENT ATHEROSCLEROSIS REPORTS · 2026",
-      "description": "Adrián Hernández-Cacho, Jiaqi Ni, Jesús F García-Gavilán, Josué Alberto Pérez-Acosta, ...",
-      "links": [
-        {
-          "label": "DOI",
-          "url": "https://doi.org/10.1007/s11883-026-01463-7"
-        },
-        {
-          "label": "PubMed",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42726368/"
-        }
-      ],
-      "originalTitle": "The Role of the Gut Microbiome in the Relationship Between the Mediterranean Diet and Cardiovascular Disease Risk.",
       "year": "2026",
       "tags": []
     }
